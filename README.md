@@ -255,10 +255,4 @@ WELCOME TO MY WORLD
 </div>
 <div align="center">
 
-## 🔴 RED MATRIX // DIGITAL RAIN
 
-<img src="https://media.giphy.com/media/oEI9uBYSzLpBK/giphy.gif" width="100%" alt="Digital Matrix Rain">
-
-<code>INITIALIZING RED PROTOCOL...</code>
-
-</div>
