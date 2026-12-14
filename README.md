@@ -3,7 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,40:380000,100:FF0000&height=220&section=header&text=SAJAD.exe&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=RED%20PROTOCOL%20%7C%20DEVELOPER%20IN%20PROGRESS&descSize=15&descAlignY=58&animation=fadeIn"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sajad+%F0%9F%91%8B;Learning+Python+%F0%9F%90%8D;Exploring+the+World+of+Code;One+Line+at+a+Time+%E2%9A%A1" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=900&color=FF3333&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Sajad+%F0%9F%91%8B;Learning+Python+%F0%9F%90%8D;Exploring+the+World+of+Code;One+Line+at+a+Time+%E2%9A%A1"/>
 
 <br/>
 
@@ -28,7 +28,7 @@ class Developer:
 
     def __init__(self):
         self.name = "Sajad"
-        self.country = "Iran 🇮🇷"
+        self.country = "Iran"
         self.role = "Aspiring Developer"
         self.learning = ["Python"]
         self.interests = [
@@ -44,7 +44,7 @@ class Developer:
 me = Developer()
 ```
 
-- 🔭 Currently exploring programming.
+- 🔭 Exploring the world of programming.
 - 🐍 Learning Python from the ground up.
 - 💻 Practicing and building new skills.
 - 🚀 Working towards becoming a software developer.
@@ -68,72 +68,13 @@ me = Developer()
 
 ---
 
-<div align="center">
-
-# 📊 GITHUB STATISTICS
-
-### `> System Performance`
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3333&icon_color=FF0000&text_color=FFFFFF&ring_color=FF0000"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3333&text_color=FFFFFF"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🔥 CONTRIBUTION ACTIVITY
-
-### `> Tracking Coding Journey`
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=0D0D0D&color=FF4444&line=FF0000&point=FFFFFF&area=true&hide_border=true&custom_title=SAJAD%20-%20CONTRIBUTION%20GRAPH"/>
-
-</div>
-
----
-
-<div align="center">
-
-# 🎯 CURRENT MISSION
-
-| Mission | Status |
-|:---|:---:|
-| Start Programming | ✅ |
-| Learn Python | 🟡 |
-| Build First Projects | 🔜 |
-| Improve Problem Solving | 🔜 |
-| Explore More Technologies | 🔜 |
-
-</div>
-
----
-
-<div align="center">
-
-# 🩸 DEVELOPER MINDSET
-
-### `LEARN // BUILD // FAIL // IMPROVE`
-
-**"Every expert was once a beginner."**
-
-<br/>
-
-
----
-
-<div align="center">
-
 # ☠️ SYSTEM IDENTITY
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2500&pause=700&color=FF0000&center=true&vCenter=true&width=600&lines=IDENTITY%3A+SAJAD;STATUS%3A+LEARNING+MODE;MISSION%3A+BECOME+A+DEVELOPER;ACCESS+GRANTED..." />
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2500&pause=700&color=FF0000&center=true&vCenter=true&width=600&lines=IDENTITY%3A+SAJAD;STATUS%3A+LEARNING+MODE;MISSION%3A+BECOME+A+DEVELOPER;ACCESS+GRANTED..."/>
 
 </div>
-
-### 🩸 `01` — WHO AM I?
 
 ```bash
 ┌──[ SAJAD@RED-PROTOCOL ]
@@ -146,67 +87,13 @@ Focus      : Programming
 Mission    : Turning ideas into code
 ```
 
-### ⚡ `02` — CURRENT OPERATIONS
-
-| SYSTEM | STATUS |
-|---|---|
-| Python | 🟢 LEARNING |
-| Problem Solving | 🟡 IN PROGRESS |
-| Git & GitHub | 🟡 EXPLORING |
-| New Projects | 🔴 LOADING... |
-
-### 🕶️ `03` — TERMINAL
-
-```python
-while True:
-    learn()
-    experiment()
-    build()
-    improve()
-```
-
-<div align="center">
-
-**[ END OF TRANSMISSION ]**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0000&height=3&section=footer"/>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0d0000&text=SAJAD.exe&fontColor=ff0000&fontSize=65&animation=fadeIn&stroke=ff0000&strokeWidth=2&desc=RED%20PROTOCOL%20%7C%20SYSTEM%20ONLINE&descAlignY=75&descSize=17"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=20&duration=2200&pause=600&color=FF0000&center=true&vCenter=true&width=700&lines=INITIALIZING+RED+PROTOCOL...;ACCESS+GRANTED;WELCOME+TO+SAJAD.exe;LEARN.+BUILD.+REPEAT."/>
-
-</div>
-
----
-
-# ☠️ COMMAND CENTER
-
-```text
-╔══════════════════════════════════════╗
-║          SAJAD.exe SYSTEM             ║
-╠══════════════════════════════════════╣
-║ USER       : SAJAD                   ║
-║ CODENAME   : RED PROTOCOL            ║
-║ STATUS     : LEARNING                ║
-║ MAIN LANG  : PYTHON                  ║
-║ MODE       : DEVELOPMENT             ║
-║ SECURITY   : AUTHORIZED              ║
-╚══════════════════════════════════════╝
-```
-
 ## 🩸 SYSTEM MONITOR
 
 | MODULE | STATUS |
 |:---|:---:|
 | Python | 🟢 LEARNING |
-| Programming | 🟡 IN PROGRESS |
-| GitHub | 🟢 ACTIVE |
+| Problem Solving | 🟡 IN PROGRESS |
+| Git & GitHub | 🟡 EXPLORING |
 | Projects | 🔴 LOADING |
 | Developer Mode | ⚡ ON |
 
@@ -218,20 +105,22 @@ while True:
 SAJAD.exe
 │
 ├── PROGRAMMING
-│   ├── Python          [ LEARNING ]
-│   ├── Problem Solving [ IN PROGRESS ]
-│   └── Algorithms     [ LOCKED ]
+│   ├── Python           [ LEARNING ]
+│   ├── Problem Solving  [ IN PROGRESS ]
+│   └── Algorithms       [ FUTURE ]
 │
 ├── DEVELOPMENT
-│   ├── Git & GitHub   [ EXPLORING ]
-│   ├── Web Development [ FUTURE ]
-│   └── Projects       [ LOADING ]
+│   ├── Git & GitHub     [ EXPLORING ]
+│   ├── Web Development  [ FUTURE ]
+│   └── Projects         [ LOADING ]
 │
 └── NEXT LEVEL
     ├── Build Projects
     ├── Learn New Tools
     └── Improve Every Day
 ```
+
+---
 
 ## ⚡ PROJECT ARCHIVE
 
@@ -240,12 +129,12 @@ SAJAD.exe
 | PROJECT | DESCRIPTION | STATUS |
 |:---|:---|:---:|
 | `PROJECT_001` | First Python project | 🔄 |
-| `PROJECT_002` | More projects coming | 🔒 |
-| `PROJECT_003` | Future experiment | 🔒 |
+| `PROJECT_002` | Future experiment | 🔒 |
+| `PROJECT_003` | More projects coming | 🔒 |
 
 </div>
 
-> New projects will be added here as they are built.
+> Real projects and repository links will be added here as they are built.
 
 ---
 
@@ -264,18 +153,21 @@ SAJAD.exe
 ## 🖥️ SECRET TERMINAL
 
 ```bash
-root@sajad:~$ ./start.sh
+┌──[ SAJAD@RED-PROTOCOL ]
+└─$ ./start.sh
 
 [ OK ] Initializing system...
 [ OK ] Loading Python module...
 [ OK ] Connecting to GitHub...
 [ OK ] Developer mode activated.
 
-root@sajad:~$ echo "WELCOME TO MY WORLD"
+┌──[ SAJAD@RED-PROTOCOL ]
+└─$ echo "WELCOME TO MY WORLD"
 
 WELCOME TO MY WORLD
 
-root@sajad:~$ _
+┌──[ SAJAD@RED-PROTOCOL ]
+└─$ _
 ```
 
 ---
@@ -284,21 +176,27 @@ root@sajad:~$ _
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&theme=dark&bg_color=0d0000&title_color=ff0000&icon_color=ff0000&text_color=ffffff&border_color=ff0000&hide_border=false" width="49%"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF3333&icon_color=FF0000&text_color=FFFFFF&ring_color=FF0000"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&theme=dark&bg_color=0d0000&title_color=ff0000&text_color=ffffff&border_color=ff0000" width="49%"/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sajad-ghadimi15&theme=dark&background=0d0000&ring=ff0000&fire=ff0000&currStreakLabel=ff0000&sideLabels=ffffff&border=ff0000" width="75%"/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FF3333&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=sajad-ghadimi15&theme=dark&background=0D0D0D&ring=FF0000&fire=FF0000&currStreakLabel=FF0000&sideLabels=FFFFFF&border=FF0000"/>
 
 </div>
 
 ---
 
-## 📈 CONTRIBUTION ACTIVITY
+## 🔥 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=0d0000&color=ff0000&line=ff0000&point=ffffff&area=true&hide_border=true" width="100%"/>
+### `> Tracking Coding Journey`
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=0D0D0D&color=FF4444&line=FF0000&point=FFFFFF&area=true&hide_border=true&custom_title=SAJAD%20-%20CONTRIBUTION%20GRAPH"/>
 
 </div>
 
@@ -318,25 +216,34 @@ root@sajad:~$ _
 
 ---
 
-## 🔴 SYSTEM FOOTER
+## 🩸 DEVELOPER MINDSET
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0000&height=3"/>
+### `LEARN // BUILD // FAIL // IMPROVE`
 
-**NO LIMITS. JUST CODE.**
-
-`SAJAD.exe` | `RED PROTOCOL` | `2026`
-
-<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=for-the-badge&color=red&label=PROFILE+VISITORS"/>
+**"Every expert was once a beginner."**
 
 </div>
 
+---
+
+## 🔴 SYSTEM FOOTER
+
+<div align="center">
 
 <img src="https://img.shields.io/badge/BUILT_WITH-CURIOSITY-FF0000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/POWERED_BY-PASSION-222222?style=for-the-badge"/>
 
 <br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=for-the-badge&color=red&label=PROFILE+VISITORS"/>
+
+<br/><br/>
+
+**NO LIMITS. JUST CODE.**
+
+`SAJAD.exe` | `RED PROTOCOL`
 
 <sub>Thanks for visiting my profile. See you in the next commit! 👾</sub>
 
