@@ -173,6 +173,166 @@ while True:
 
 </div>
 
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0d0000&text=SAJAD.exe&fontColor=ff0000&fontSize=65&animation=fadeIn&stroke=ff0000&strokeWidth=2&desc=RED%20PROTOCOL%20%7C%20SYSTEM%20ONLINE&descAlignY=75&descSize=17"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=20&duration=2200&pause=600&color=FF0000&center=true&vCenter=true&width=700&lines=INITIALIZING+RED+PROTOCOL...;ACCESS+GRANTED;WELCOME+TO+SAJAD.exe;LEARN.+BUILD.+REPEAT."/>
+
+</div>
+
+---
+
+# ☠️ COMMAND CENTER
+
+```text
+╔══════════════════════════════════════╗
+║          SAJAD.exe SYSTEM             ║
+╠══════════════════════════════════════╣
+║ USER       : SAJAD                   ║
+║ CODENAME   : RED PROTOCOL            ║
+║ STATUS     : LEARNING                ║
+║ MAIN LANG  : PYTHON                  ║
+║ MODE       : DEVELOPMENT             ║
+║ SECURITY   : AUTHORIZED              ║
+╚══════════════════════════════════════╝
+```
+
+## 🩸 SYSTEM MONITOR
+
+| MODULE | STATUS |
+|:---|:---:|
+| Python | 🟢 LEARNING |
+| Programming | 🟡 IN PROGRESS |
+| GitHub | 🟢 ACTIVE |
+| Projects | 🔴 LOADING |
+| Developer Mode | ⚡ ON |
+
+---
+
+## 💻 SKILL TREE
+
+```text
+SAJAD.exe
+│
+├── PROGRAMMING
+│   ├── Python          [ LEARNING ]
+│   ├── Problem Solving [ IN PROGRESS ]
+│   └── Algorithms     [ LOCKED ]
+│
+├── DEVELOPMENT
+│   ├── Git & GitHub   [ EXPLORING ]
+│   ├── Web Development [ FUTURE ]
+│   └── Projects       [ LOADING ]
+│
+└── NEXT LEVEL
+    ├── Build Projects
+    ├── Learn New Tools
+    └── Improve Every Day
+```
+
+## ⚡ PROJECT ARCHIVE
+
+<div align="center">
+
+| PROJECT | DESCRIPTION | STATUS |
+|:---|:---|:---:|
+| `PROJECT_001` | First Python project | 🔄 |
+| `PROJECT_002` | More projects coming | 🔒 |
+| `PROJECT_003` | Future experiment | 🔒 |
+
+</div>
+
+> New projects will be added here as they are built.
+
+---
+
+## 🏆 ACHIEVEMENT SYSTEM
+
+| ACHIEVEMENT | DESCRIPTION |
+|:---|:---|
+| 🩸 FIRST LOGIN | Created GitHub profile |
+| 🐍 PYTHON INIT | Started learning Python |
+| ⚡ CODE EXPLORER | Exploring programming |
+| ☠️ PROJECT BUILDER | Future milestone |
+| 🔥 DEVELOPER MODE | Work in progress |
+
+---
+
+## 🖥️ SECRET TERMINAL
+
+```bash
+root@sajad:~$ ./start.sh
+
+[ OK ] Initializing system...
+[ OK ] Loading Python module...
+[ OK ] Connecting to GitHub...
+[ OK ] Developer mode activated.
+
+root@sajad:~$ echo "WELCOME TO MY WORLD"
+
+WELCOME TO MY WORLD
+
+root@sajad:~$ _
+```
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&theme=dark&bg_color=0d0000&title_color=ff0000&icon_color=ff0000&text_color=ffffff&border_color=ff0000&hide_border=false" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&theme=dark&bg_color=0d0000&title_color=ff0000&text_color=ffffff&border_color=ff0000" width="49%"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sajad-ghadimi15&theme=dark&background=0d0000&ring=ff0000&fire=ff0000&currStreakLabel=ff0000&sideLabels=ffffff&border=ff0000" width="75%"/>
+
+</div>
+
+---
+
+## 📈 CONTRIBUTION ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=0d0000&color=ff0000&line=ff0000&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+## 🧬 DEVELOPER ROADMAP
+
+```text
+[✓] Create GitHub Profile
+[✓] Start Python Learning
+[ ] Learn Python Fundamentals
+[ ] Build First Real Project
+[ ] Learn Git & GitHub
+[ ] Explore Web Development
+[ ] Build Something Awesome
+```
+
+---
+
+## 🔴 SYSTEM FOOTER
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0000&height=3"/>
+
+**NO LIMITS. JUST CODE.**
+
+`SAJAD.exe` | `RED PROTOCOL` | `2026`
+
+<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=for-the-badge&color=red&label=PROFILE+VISITORS"/>
+
+</div>
+
+
 <img src="https://img.shields.io/badge/BUILT_WITH-CURIOSITY-FF0000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/POWERED_BY-PASSION-222222?style=for-the-badge"/>
 
