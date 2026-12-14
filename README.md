@@ -122,6 +122,57 @@ me = Developer()
 
 <br/>
 
+
+---
+
+<div align="center">
+
+# ☠️ SYSTEM IDENTITY
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&duration=2500&pause=700&color=FF0000&center=true&vCenter=true&width=600&lines=IDENTITY%3A+SAJAD;STATUS%3A+LEARNING+MODE;MISSION%3A+BECOME+A+DEVELOPER;ACCESS+GRANTED..." />
+
+</div>
+
+### 🩸 `01` — WHO AM I?
+
+```bash
+┌──[ SAJAD@RED-PROTOCOL ]
+└─$ whoami
+
+Name       : Sajad
+Codename   : SAJAD.exe
+Status     : Learning Python
+Focus      : Programming
+Mission    : Turning ideas into code
+```
+
+### ⚡ `02` — CURRENT OPERATIONS
+
+| SYSTEM | STATUS |
+|---|---|
+| Python | 🟢 LEARNING |
+| Problem Solving | 🟡 IN PROGRESS |
+| Git & GitHub | 🟡 EXPLORING |
+| New Projects | 🔴 LOADING... |
+
+### 🕶️ `03` — TERMINAL
+
+```python
+while True:
+    learn()
+    experiment()
+    build()
+    improve()
+```
+
+<div align="center">
+
+**[ END OF TRANSMISSION ]**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d0000&height=3&section=footer"/>
+
+</div>
+
 <img src="https://img.shields.io/badge/BUILT_WITH-CURIOSITY-FF0000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/POWERED_BY-PASSION-222222?style=for-the-badge"/>
 
