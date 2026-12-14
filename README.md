@@ -250,3 +250,6 @@ WELCOME TO MY WORLD
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,50:380000,100:000000&height=120&section=footer"/>
 
 </div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" width="100%">
+</div>
