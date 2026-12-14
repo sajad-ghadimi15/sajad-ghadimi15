@@ -1,34 +1,43 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:450A0A,100:DC2626&height=220&section=header&text=SAJAD.exe&fontSize=66&fontColor=FFFFFF&fontAlignY=38&desc=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20IMPROVE&descSize=16&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:450A0A,100:DC2626&height=220&section=header&text=SAJAD.exe&fontSize=66&fontColor=FFFFFF&fontAlignY=38&desc=RED%20PROTOCOL%20%E2%80%A2%20LEARN%20%E2%80%A2%20BUILD&descSize=16&descAlignY=60&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=F87171&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Sajad+%F0%9F%91%8B;Python+Learner+%7C+Aspiring+Developer;Exploring+code+one+step+at+a+time;Always+learning+something+new" alt="Typing introduction" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-PYTHON-DC2626?style=for-the-badge&logo=python&logoColor=white" alt="Python focus" />
-<img src="https://img.shields.io/badge/STATUS-LEARNING-18181B?style=for-the-badge&logo=github&logoColor=white" alt="Learning status" />
+<img src="https://img.shields.io/badge/STATUS-RED%20PROTOCOL-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Red protocol" />
+<img src="https://img.shields.io/badge/FOCUS-PYTHON-18181B?style=for-the-badge&logo=python&logoColor=white" alt="Python focus" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 SYSTEM IDENTITY
 
-Hi! I'm **Sajad**, an aspiring developer exploring the world of programming.
+```python
+class Sajad:
+    username = "sajad-ghadimi15"
+    role = "Python Learner"
+    current_mission = "Level up every day"
+    mindset = "Learn • Build • Improve"
+
+    def __init__(self):
+        self.status = "Always learning"
+```
 
 - 🐍 Currently learning **Python**
-- 💡 Interested in programming, technology, and problem-solving
-- 🛠️ Practicing by experimenting and building small projects
-- 🎯 My goal is to grow into a skilled developer, one project at a time
+- ⚡ Exploring programming, technology, and problem-solving
+- 🛠️ Practicing by experimenting and building projects
+- 🎯 Working toward becoming a skilled developer
 
-> I believe consistency beats perfection. Keep learning, keep building.
+> **The mission:** keep learning, keep building, and never stop improving.
 
-## 🧰 Tech & Tools
+## 🧠 SKILL TREE
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Tech stack icons" />
 
 <br/>
 
@@ -37,35 +46,49 @@ Hi! I'm **Sajad**, an aspiring developer exploring the world of programming.
 
 </div>
 
-## 📈 GitHub at a Glance
+## 📊 GITHUB SYSTEM
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F87171&icon_color=EF4444&text_color=E5E7EB&rank_icon=github" alt="Sajad's GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=E5E7EB" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F87171&icon_color=EF4444&text_color=E5E7EB&rank_icon=github" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=0D1117&title_color=F87171&text_color=E5E7EB" alt="Top languages" />
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=sajad-ghadimi15&theme=dark&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171" alt="GitHub contribution streak" />
+<img width="75%" src="https://streak-stats.demolab.com?user=sajad-ghadimi15&theme=dark&hide_border=true&background=0D1117&ring=EF4444&fire=F87171&currStreakLabel=F87171" alt="GitHub streak" />
 
 </div>
 
-## 🌱 Current Learning Path
+## 🐍 CONTRIBUTION SNAKE
 
-- [x] Set up my GitHub profile
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
+
+</div>
+
+## 🚀 PROJECT ARCHIVE
+
+Building skills one project at a time. New projects will appear here as I publish them.
+
+<div align="center">
+
+<a href="https://github.com/sajad-ghadimi15?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE-ALL%20REPOSITORIES-DC2626?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
+
+</div>
+
+## 🎯 DEVELOPER ROADMAP
+
+- [x] Set up GitHub profile
 - [x] Start learning Python
 - [ ] Strengthen Python fundamentals
-- [ ] Build and publish my first Python project
-- [ ] Get more comfortable with Git and GitHub
-- [ ] Explore new areas of software development
+- [ ] Build and publish Python projects
+- [ ] Improve Git and GitHub workflow
+- [ ] Explore more development tools
 
-## 🚀 Projects
-
-I'm building my skills step by step. As I publish projects, I'll feature the most interesting ones here.
-
-➡️ **[Explore my repositories](https://github.com/sajad-ghadimi15?tab=repositories)**
-
-## 🤝 Connect
+## 🤝 CONNECT
 
 <div align="center">
 
@@ -75,11 +98,11 @@ I'm building my skills step by step. As I publish projects, I'll feature the mos
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=flat-square&color=DC2626&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=flat-square&color=DC2626&label=PROFILE+VISITORS" alt="Profile visitors" />
 
 ### **LEARN • BUILD • IMPROVE**
 
-<sub>Thanks for stopping by. See you in the next commit! 👾</sub>
+<sub>System online. More commits, more progress. 👾</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DC2626,55:450A0A,100:09090B&height=110&section=footer" />
 
