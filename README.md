@@ -247,31 +247,6 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 ---
 
-<div align="center">
-
-## <span style="color:#FF3333">11</span> — PIXEL CORNER
-
-```text
-             .--------.
-             |  CODE  |
-             |  ____  |
-             | |____| |
-             |________|
-                ||||
-          _____/  \\_____
-         /   KEEP BUILDING \\
-        /___________________\\
-
-          [ LEARN • CREATE ]
-```
-
-**LEARN → EXPERIMENT → BUILD → IMPROVE**
-
-<sub>Every expert started as a beginner.</sub>
-
-</div>
-
----
 
 <div align="center">
 
