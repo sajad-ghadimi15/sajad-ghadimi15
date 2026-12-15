@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
+<title id="t">Red Digital Universe</title><desc id="d">A dark digital universe with a glowing red wireframe planet and orbital network.</desc>
+<defs>
+ <radialGradient id="bg"><stop stop-color="#240707"/><stop offset="1" stop-color="#050505"/></radialGradient>
+ <radialGradient id="planet"><stop stop-color="#ff5b5b" stop-opacity=".42"/><stop offset=".62" stop-color="#a60000" stop-opacity=".22"/><stop offset="1" stop-color="#080808" stop-opacity=".05"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#7d2020" stroke-opacity=".22" stroke-width="1"/></pattern>
+</defs>
+<rect width="1000" height="330" rx="18" fill="url(#bg)"/><rect width="1000" height="330" rx="18" fill="url(#grid)"/>
+<g fill="#ff5555" opacity=".8"><circle cx="92" cy="58" r="2"/><circle cx="182" cy="245" r="1.5"/><circle cx="820" cy="70" r="2"/><circle cx="900" cy="250" r="1.5"/><circle cx="735" cy="280" r="1"/></g>
+<g transform="translate(720 165)" filter="url(#glow)">
+ <circle r="112" fill="url(#planet)" stroke="#d52a2a" stroke-opacity=".75" stroke-width="1.5"/>
+ <ellipse rx="112" ry="38" fill="none" stroke="#ff4545" stroke-opacity=".65" transform="rotate(-24)"/>
+ <ellipse rx="112" ry="65" fill="none" stroke="#a51c1c" stroke-opacity=".6" transform="rotate(32)"/>
+ <ellipse rx="112" ry="87" fill="none" stroke="#a51c1c" stroke-opacity=".45" transform="rotate(-58)"/>
+ <path d="M-112 0H112M0-112V112M-80-80L80 80M-80 80L80-80" stroke="#ff4545" stroke-opacity=".28"/>
+ <circle r="4" fill="#fff"/><circle cx="80" cy="-58" r="4" fill="#ff7777"/>
+</g>
+<g font-family="monospace">
+ <text x="58" y="82" fill="#ff4b4b" font-size="13" letter-spacing="4">PERSONAL DIGITAL SPACE / 001</text>
+ <text x="58" y="145" fill="#fff" font-size="43" font-weight="700" letter-spacing="2">SAJAD</text>
+ <text x="60" y="178" fill="#ff4545" font-size="18" letter-spacing="5">RED DIGITAL UNIVERSE</text>
+ <path d="M60 204H410" stroke="#a51c1c" stroke-width="2"/>
+ <text x="60" y="237" fill="#c8c8c8" font-size="13">CURIOSITY → CODE → CREATION</text>
+ <text x="60" y="270" fill="#777" font-size="11">SYSTEM THEME: BLACK / CRIMSON</text>
+</g></svg>
