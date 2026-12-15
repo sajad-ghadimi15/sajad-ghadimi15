@@ -1,21 +1,22 @@
 <div align="center">
 
 <a href="https://github.com/sajad-ghadimi15">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,25:240000,55:700000,100:FF2525&text=SAJAD%20GHADIMI&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=STUDENT%20%7C%20PYTHON%20LEARNER%20%7C%20FUTURE%20SOFTWARE%20DEVELOPER&descAlignY=59&descSize=14&animation=fadeIn" alt="Sajad Ghadimi header" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,25:240000,55:700000,100:FF2525&text=SAJAD%20GHADIMI&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=STUDENT%20%7C%20PYTHON%20LEARNER%20%7C%20FUTURE%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" alt="Sajad Ghadimi header" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=760&lines=Hello%2C+World!+I'm+Sajad.;Learning+Python+from+the+ground+up.;Curiosity+into+code.;Learn+%7C+Practice+%7C+Improve;One+day%2C+one+big+project." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=780&lines=Hello%2C+World!+I'm+Sajad.;Learning+Python+from+the+ground+up.;Curiosity+into+code.;Learn+%7C+Practice+%7C+Improve;One+day%2C+one+big+project." alt="Typing introduction" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BASED%20IN-Iran-8B0000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Based in Iran" />
+<img src="https://img.shields.io/badge/LOCATION-Iran-8B0000?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/STATUS-LEARNING-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Status" />
 <img src="https://img.shields.io/badge/FOCUS-Python-181818?style=for-the-badge&logo=python&logoColor=FF4545" alt="Python focus" />
-<img src="https://img.shields.io/badge/MINDSET-Always%20Learning-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Always learning" />
+<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-8B0000?style=for-the-badge&logo=github&logoColor=white" alt="Mindset" />
 
 <br/><br/>
 
-<a href="https://github.com/sajad-ghadimi15?tab=followers"><img src="https://img.shields.io/github/followers/sajad-ghadimi15?label=Followers&style=flat-square&color=9B111E&labelColor=111111&logo=github" alt="GitHub followers" /></a>
-<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&label=PROFILE%20VIEWS&color=9B111E&style=flat-square" alt="Profile views" />
+<a href="https://github.com/sajad-ghadimi15?tab=followers"><img src="https://img.shields.io/github/followers/sajad-ghadimi15?label=FOLLOWERS&style=for-the-badge&color=9B111E&labelColor=111111&logo=github" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&label=PROFILE%20VIEWS&color=9B111E&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -35,6 +36,8 @@ My long-term goal is to become a professional software developer and build a maj
 
 > **Big goals are built one small step at a time.**
 
+---
+
 <div align="center">
 
 ## <span style="color:#FF3333">02</span> — DEVELOPER ID
@@ -47,8 +50,8 @@ class Sajad:
     location = "Iran"
     role = "Student | Beginner Developer"
 
-    main_interest = "Programming"
-    currently_learning = ["Python", "Programming Fundamentals"]
+    interests = ["Programming", "Python"]
+    currently_learning = ["Python", "Programming Fundamentals", "Git", "GitHub"]
 
     long_term_goal = "Become a professional developer"
     dream = "Build a big project of my own"
@@ -62,9 +65,9 @@ class Sajad:
 
 ## <span style="color:#FF3333">03</span> — LEARNING TOOLKIT
 
-*The tools and technologies I'm currently learning and exploring.*
+*Technologies I'm currently learning and exploring.*
 
-<img src="https://skillicons.dev/icons?i=python,git,github&theme=dark" alt="Python, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code" />
 
 <br/><br/>
 
@@ -80,7 +83,7 @@ class Sajad:
 |:--|:--|
 | Python | Fundamentals, syntax, and writing programs |
 | Programming | Logic, problem-solving, and computational thinking |
-| Git | Understanding version control and tracking changes |
+| Git | Version control and tracking changes |
 | GitHub | Repositories, commits, README files, and collaboration |
 
 ---
@@ -93,9 +96,31 @@ class Sajad:
 
 I'm still building my foundations, so I don't have projects ready to feature yet. This section will grow as I create and publish my first programs.
 
+<table>
+  <tr>
+    <td align="center" width="100%">
+      <img src="https://img.shields.io/badge/PROJECTS-UNDER%20CONSTRUCTION-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Projects under construction" />
+      <p><b>First projects are on the way.</b></p>
+      <p>Learning today. Building tomorrow.</p>
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECTS-Coming%20Soon-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Projects coming soon" />
+## <span style="color:#FF3333">05</span> — TECH STACK
+
+**Languages & Tools**
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Current tools" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MAIN%20LANGUAGE-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/VERSION%20CONTROL-Git-F05032?style=flat-square&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/PLATFORM-GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 
 </div>
 
@@ -103,7 +128,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">05</span> — GITHUB ANALYTICS
+## <span style="color:#FF3333">06</span> — GITHUB ANALYTICS
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6&ring_color=9B111E" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6" alt="Most used languages" />
@@ -112,13 +137,19 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <img width="78%" src="https://streak-stats.demolab.com?user=sajad-ghadimi15&theme=dark&hide_border=true&background=090909&ring=FF2525&fire=FF4545&currStreakLabel=FF4545&sideLabels=E6E6E6&dates=AAAAAA" alt="GitHub streak statistics" />
 
+<br/><br/>
+
+<a href="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</a>
+
 </div>
 
 ---
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — CONTRIBUTION SNAKE
+## <span style="color:#FF3333">07</span> — CONTRIBUTION SNAKE
 
 *Every contribution is another step forward.*
 
@@ -130,7 +161,21 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">07</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">08</span> — CURRENTLY EXPLORING
+
+</div>
+
+- Python fundamentals and clean code
+- Programming logic and problem-solving
+- Git and GitHub workflow
+- Building small projects to practice what I learn
+- Understanding how software is designed and developed
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">09</span> — THE ROAD AHEAD
 
 </div>
 
@@ -147,7 +192,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">08</span> — CONNECT WITH ME
+## <span style="color:#FF3333">10</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -162,6 +207,12 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:FF2525,45:700000,100:050505" alt="Red and black footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:FF2525,45:700000,100:050505" alt="Red and black footer" />
 
 </div>
+
+<p align="right">
+  <a href="#top">
+    <img src="https://img.shields.io/badge/BACK%20TO%20TOP-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Back to top" />
+  </a>
+</p>
