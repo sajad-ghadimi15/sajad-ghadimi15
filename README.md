@@ -4,7 +4,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,25:240000,55:700000,100:FF2525&text=SAJAD%20GHADIMI&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=STUDENT%20%7C%20PYTHON%20LEARNER%20%7C%20FUTURE%20SOFTWARE%20DEVELOPER&descAlignY=59&descSize=14&animation=fadeIn" alt="Sajad Ghadimi header" />
 </a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=760&lines=Hello%2C+World!+I'm+Sajad.;Learning+Python+from+the+ground+up.;Curiosity+ วันนี้?;Learn+%7C+Practice+%7C+Improve;One+day%2C+one+big+project." alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=760&lines=Hello%2C+World!+I'm+Sajad.;Learning+Python+from+the+ground+up.;Curiosity+into+code.;Learn+%7C+Practice+%7C+Improve;One+day%2C+one+big+project." alt="Typing introduction" />
 
 <br/>
 
