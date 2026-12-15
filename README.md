@@ -147,11 +147,22 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 </div>
 
+
 ---
 
 <div align="center">
 
-## <span style="color:#FF3333">07</span> — CONTRIBUTION SNAKE
+## <span style="color:#FF3333">07</span> — GITHUB TROPHIES
+
+<img src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">08</span> — CONTRIBUTION SNAKE
 
 *Every contribution is another step forward.*
 
@@ -163,7 +174,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">08</span> — CURRENTLY EXPLORING
+## <span style="color:#FF3333">09</span> — CURRENTLY EXPLORING
 
 </div>
 
@@ -177,7 +188,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">09</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">10</span> — THE ROAD AHEAD
 
 </div>
 
@@ -194,7 +205,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">10</span> — CONNECT WITH ME
+## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
