@@ -242,8 +242,6 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <br/><br/>
 
-<br/><br/>
-
 <img src="https://img.shields.io/badge/PROFILE-ONLINE-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Profile online" />
 <img src="https://img.shields.io/badge/STATUS-LEARNING-181818?style=for-the-badge&logo=python&logoColor=FF4545" alt="Learning status" />
 <img src="https://img.shields.io/badge/NEXT%20MISSION-BUILD%20PROJECTS-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Next mission build projects" />
