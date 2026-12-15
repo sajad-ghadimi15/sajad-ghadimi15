@@ -140,7 +140,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 ## <span style="color:#FF3333">06</span> — GITHUB ANALYTICS
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6&ring_color=9B111E" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6" alt="Most used languages" />
 
 <br/><br/>
 
