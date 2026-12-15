@@ -237,16 +237,15 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 ## <span style="color:#FF3333">12</span> — GITHUB SKYLINE
 
-*Explore a 3D-style view of GitHub contributions.*
+*My contribution history, turned into a 3D skyline.*
 
-The old GitHub Skyline website is no longer available. GitHub's official replacement is the **gh-skyline** CLI extension, which generates a 3D-printable STL model from contribution history.
-
-<a href="https://github.com/github/gh-skyline">
-  <img src="https://img.shields.io/badge/VIEW%20OFFICIAL%20GH--SKYLINE-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="View official GitHub Skyline CLI project" />
+<a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15/blob/main/assets/sajad-github-skyline.stl">
+  <img src="https://img.shields.io/badge/OPEN%203D%20SKYLINE-MODEL-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open my interactive 3D GitHub Skyline model" />
 </a>
 
-</div>
+<sub>The model is generated automatically from my GitHub contribution graph. Open the STL file on GitHub to view it in 3D.</sub>
 
+</div>
 ---
 
 
