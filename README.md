@@ -147,11 +147,13 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — CONTRIBUTION SNAKE
+## <span style="color:#FF3333">06</span> — 3D CONTRIBUTION PROFILE
 
-*Every contribution is another step forward.*
+*My GitHub activity, rendered as a three-dimensional landscape.*
 
-<img src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" width="100%" />
+<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" />
+
+<sub>Automatically generated from my GitHub contribution history.</sub>
 
 </div>
 
