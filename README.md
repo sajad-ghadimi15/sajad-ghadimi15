@@ -308,7 +308,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 *Small steps, real code.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=700&color=FF4545&center=true&vCenter=true&width=720&height=90&lines=print(%22Hello%2C+GitHub!%22);for+step+in+learning%3A+practice(step); Keep+building.+Keep+learning." alt="Animated code lines" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=700&color=FF4545&center=true&vCenter=true&width=720&height=90&lines=print%28%22Hello%2C+GitHub%21%22%29%3Bprint%28%22Learning+Python%2C+one+step+at+a+time.%22%29" alt="Animated Python code lines" />
 
 </div>
 
