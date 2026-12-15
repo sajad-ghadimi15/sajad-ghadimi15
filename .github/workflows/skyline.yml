@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir -p assets
           YEAR="$(date -u +%Y)"
-          gh skyline --user sajad-ghadimi15 --year "$YEAR" --output "assets/sajad-github-skyline-$YEAR.stl"
+          gh skyline --user sajad-ghadimi15 --year "$YEAR" --output "assets/sajad-github-skyline.stl"
 
       - name: Commit generated 3D model
         run: |
