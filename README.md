@@ -177,6 +177,16 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sajad-ghadimi15&theme=github_dark" alt="GitHub statistics summary" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sajad-ghadimi15&theme=github_dark&utcOffset=3.5" alt="GitHub productive time overview" />
 
+
+<br/><br/>
+
+## <span style="color:#FF3333">07.5</span> — CONTRIBUTION SNAKE
+
+*An animated snake moving across my GitHub contribution graph.*
+
+<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
+
+
 </div>
 
 ---
