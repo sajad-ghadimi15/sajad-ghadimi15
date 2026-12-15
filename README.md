@@ -147,21 +147,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — 3D CONTRIBUTION PROFILE
-
-*My GitHub activity, rendered as a three-dimensional landscape.*
-
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution graph" />
-
-<sub>Automatically generated from my GitHub contribution history.</sub>
-
-</div>
-
----
-
-<div align="center">
-
-## <span style="color:#FF3333">07</span> — CONTRIBUTION OVERVIEW
+## <span style="color:#FF3333">06</span> — CONTRIBUTION OVERVIEW
 
 *One more perspective on my GitHub journey.*
 
@@ -180,20 +166,13 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <br/><br/>
 
-## <span style="color:#FF3333">08</span> — CONTRIBUTION SNAKE
-
-*An animated snake moving across my GitHub contribution graph.*
-
-<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution snake" />
-
-
 </div>
 
 ---
 
 <div align="center">
 
-## <span style="color:#FF3333">09</span> — LANGUAGE DONUT CHART
+## <span style="color:#FF3333">07</span> — LANGUAGE DONUT CHART
 
 *Two visual views of the languages in my repositories.*
 
@@ -206,7 +185,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">10</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">08</span> — THE ROAD AHEAD
 
 </div>
 
@@ -221,37 +200,10 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 ---
 
-<div align="center">
-
-## <span style="color:#FF3333">11</span> — LIVE CODE WINDOW
-
-*Small steps, real code.*
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=700&color=FF4545&center=true&vCenter=true&width=720&height=90&lines=print%28%22Hello%2C+GitHub%21%22%29;print%28%22Learning+Python%2C+one+step+at+a+time.%22%29" alt="Animated Python code lines" />
-
-</div>
-
----
 
 <div align="center">
 
-## <span style="color:#FF3333">12</span> — GITHUB SKYLINE
-
-*My contribution history, turned into a 3D skyline.*
-
-<a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15/blob/main/assets/sajad-github-skyline.stl">
-  <img src="https://img.shields.io/badge/OPEN%203D%20SKYLINE-MODEL-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open my interactive 3D GitHub Skyline model" />
-</a>
-
-<sub>The model is generated automatically from my GitHub contribution graph. Open the STL file on GitHub to view the interactive 3D model in your browser.</sub>
-
-</div>
----
-
-
-<div align="center">
-
-## <span style="color:#FF3333">13</span> — CONNECT WITH ME
+## <span style="color:#FF3333">09</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
