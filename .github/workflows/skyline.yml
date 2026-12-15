@@ -1,0 +1,47 @@
+name: Generate GitHub Skyline
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 1 1 *"
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+
+permissions:
+  contents: write
+
+jobs:
+  skyline:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Install GitHub Skyline extension
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh extension install github/gh-skyline
+
+      - name: Generate this year's contribution skyline
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p assets
+          YEAR="$(date -u +%Y)"
+          gh skyline --user sajad-ghadimi15 --year "$YEAR" --output "assets/sajad-github-skyline-$YEAR.stl"
+
+      - name: Commit generated 3D model
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.stl
+          if git diff --cached --quiet; then
+            echo "No Skyline changes to commit."
+            exit 0
+          fi
+          git commit -m "Generate GitHub contribution Skyline"
+          git push
