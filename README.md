@@ -32,6 +32,37 @@
 
 <div align="center">
 
+## SAJAD // RED SYSTEM
+
+*Three custom modules. One personal developer identity.*
+
+### MODULE 01 — RED DIGITAL UNIVERSE
+
+<img width="100%" src="assets/red-digital-universe.svg" alt="Sajad Red Digital Universe" />
+
+### MODULE 02 — DEVELOPER EVOLUTION
+
+<img width="100%" src="assets/developer-evolution.svg" alt="Developer evolution roadmap" />
+
+*Current stage: Learner. The next stages will be updated as real projects and skills are built.*
+
+### MODULE 03 — COMMAND CENTER
+
+<img width="100%" src="assets/sajad-command-center.svg" alt="Sajad Command Center dashboard" />
+
+<a href="https://github.com/sajad-ghadimi15?tab=repositories">
+  <img src="https://img.shields.io/badge/OPEN-REPOSITORY%20CONTROL-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open repositories" />
+</a>
+<a href="https://github.com/sajad-ghadimi15">
+  <img src="https://img.shields.io/badge/OPEN-GITHUB%20PROFILE-181818?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub profile" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
 ## <span style="color:#FF3333">01</span> — ABOUT ME
 
 </div>
