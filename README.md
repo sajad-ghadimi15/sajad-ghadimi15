@@ -258,3 +258,151 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sajad-ghadimi15&theme=github_dark&utcOffset=3.5" alt="GitHub productive time overview" />
 
 </div>
+
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">13</span> — THE CONTRIBUTION UNIVERSE
+
+*An alternate view of the work behind the green squares.*
+
+<a href="https://github.com/sajad-ghadimi15">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="Contribution universe overview" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/sajad-ghadimi15?tab=overview">
+  <img src="https://img.shields.io/badge/OPEN%20MY%20CONTRIBUTION%20HISTORY-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open contribution history" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">14</span> — SKILL RADAR
+
+*An honest snapshot of what I'm exploring right now.*
+
+</div>
+
+| Skill | Current stage |
+|:--|:--|
+| Python | Learning fundamentals |
+| Git | Practicing |
+| GitHub | Exploring workflows |
+| Problem solving | Building the habit |
+| Project development | Just getting started |
+
+> This is a learning map, not a claim of professional experience. The goal is to update it as I improve.
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">15</span> — LIVE CODE WINDOW
+
+*Small steps, real code.*
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=1800&pause=700&color=FF4545&center=true&vCenter=true&width=720&height=90&lines=print(%22Hello%2C+GitHub!%22);for+step+in+learning%3A+practice(step); Keep+building.+Keep+learning." alt="Animated code lines" />
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">16</span> — DEVELOPER TIMELINE
+
+</div>
+
+```text
+START
+  |
+  +-- Discover programming
+  |
+  +-- Begin learning Python
+  |
+  +-- Explore Git and GitHub
+  |
+  +-- Practice with small programs
+  |
+  +-- Publish first projects
+  |
+  +-- Build something meaningful
+  |
+  v
+NEXT LEVEL: IN PROGRESS
+```
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">17</span> — LANGUAGE DISTRIBUTION
+
+*Repository language breakdown, updated by GitHub statistics.*
+
+<img width="78%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut-vertical&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=8" alt="Vertical donut chart of repository languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">18</span> — GITHUB SKYLINE
+
+*Explore a 3D-style view of GitHub contributions.*
+
+<a href="https://skyline.github.com/sajad-ghadimi15">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB%20SKYLINE-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="Explore GitHub Skyline" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">19</span> — PIXEL CORNER
+
+```text
+             .--------.
+             |  CODE  |
+             |  ____  |
+             | |____| |
+             |________|
+                ||||
+          _____/  \\_____
+         /   KEEP BUILDING \\
+        /___________________\\
+
+          [ LEARN • CREATE ]
+```
+
+</div>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">20</span> — THE COMMAND CENTER
+
+<a href="https://github.com/sajad-ghadimi15">
+  <img src="https://img.shields.io/badge/PROFILE-ONLINE-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Profile online" />
+  <img src="https://img.shields.io/badge/STATUS-LEARNING-181818?style=for-the-badge&logo=python&logoColor=FF4545" alt="Learning status" />
+  <img src="https://img.shields.io/badge/NEXT%20MISSION-BUILD%20PROJECTS-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Next mission build projects" />
+</a>
+
+<br/><br/>
+
+**LEARN → EXPERIMENT → BUILD → IMPROVE**
+
+<sub>Every expert started as a beginner.</sub>
+
+</div>
