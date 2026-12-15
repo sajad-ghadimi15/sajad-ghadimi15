@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="245" viewBox="0 0 1000 245" role="img" aria-labelledby="t d">
+<title id="t">Developer Evolution Roadmap</title><desc id="d">Four stages showing a learning journey from beginner to creator.</desc>
+<defs><linearGradient id="line" x1="0" x2="1"><stop stop-color="#651010"/><stop offset=".55" stop-color="#d52b2b"/><stop offset="1" stop-color="#ff5555"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1000" height="245" rx="16" fill="#080808" stroke="#4a1111"/>
+<text x="38" y="42" font-family="monospace" font-size="13" letter-spacing="3" fill="#ff5555">DEVELOPER EVOLUTION / ROADMAP</text>
+<path d="M105 112H895" stroke="#401010" stroke-width="5"/><path d="M105 112H895" stroke="url(#line)" stroke-width="2" filter="url(#g)"/>
+<g font-family="monospace" text-anchor="middle">
+ <g transform="translate(105 112)"><circle r="17" fill="#170707" stroke="#ff5555" stroke-width="2"/><circle r="5" fill="#ff5555"/><text y="47" fill="#fff" font-size="15" font-weight="bold">01 / LEARNER</text><text y="69" fill="#999" font-size="11">CURRENT CHAPTER</text></g>
+ <g transform="translate(368 112)"><circle r="14" fill="#100707" stroke="#a52a2a" stroke-width="2"/><path d="M-5 0H5M0-5V5" stroke="#ff5555"/><text y="47" fill="#ddd" font-size="15">02 / BUILDER</text><text y="69" fill="#777" font-size="11">FIRST PROJECTS</text></g>
+ <g transform="translate(632 112)"><circle r="14" fill="#100707" stroke="#a52a2a" stroke-width="2"/><path d="M-5 0H5M0-5V5" stroke="#ff5555"/><text y="47" fill="#ddd" font-size="15">03 / CREATOR</text><text y="69" fill="#777" font-size="11">OWN IDEAS</text></g>
+ <g transform="translate(895 112)"><circle r="14" fill="#100707" stroke="#a52a2a" stroke-width="2"/><path d="M-5 0H5M0-5V5" stroke="#ff5555"/><text y="47" fill="#ddd" font-size="15">04 / DEVELOPER</text><text y="69" fill="#777" font-size="11">LONG-TERM GOAL</text></g>
+</g>
+<text x="38" y="215" font-family="monospace" font-size="11" fill="#888">Progress is earned through practice and published work — not profile decoration.</text></svg>
