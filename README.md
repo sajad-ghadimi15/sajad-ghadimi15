@@ -180,7 +180,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <br/><br/>
 
-## <span style="color:#FF3333">07.5</span> — CONTRIBUTION SNAKE
+## <span style="color:#FF3333">08</span> — CONTRIBUTION SNAKE
 
 *An animated snake moving across my GitHub contribution graph.*
 
@@ -193,7 +193,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">08</span> — LANGUAGE DONUT CHART
+## <span style="color:#FF3333">09</span> — LANGUAGE DONUT CHART
 
 *Two visual views of the languages in my repositories.*
 
@@ -206,7 +206,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">09</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">10</span> — THE ROAD AHEAD
 
 </div>
 
@@ -223,7 +223,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">09</span> — LIVE CODE WINDOW
+## <span style="color:#FF3333">11</span> — LIVE CODE WINDOW
 
 *Small steps, real code.*
 
@@ -235,12 +235,14 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">10</span> — GITHUB SKYLINE
+## <span style="color:#FF3333">12</span> — GITHUB SKYLINE
 
 *Explore a 3D-style view of GitHub contributions.*
 
-<a href="https://skyline.github.com/sajad-ghadimi15">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB%20SKYLINE-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="Explore GitHub Skyline" />
+The old GitHub Skyline website is no longer available. GitHub's official replacement is the **gh-skyline** CLI extension, which generates a 3D-printable STL model from contribution history.
+
+<a href="https://github.com/github/gh-skyline">
+  <img src="https://img.shields.io/badge/VIEW%20OFFICIAL%20GH--SKYLINE-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="View official GitHub Skyline CLI project" />
 </a>
 
 </div>
@@ -250,7 +252,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <div align="center">
 
-## <span style="color:#FF3333">12</span> — CONNECT WITH ME
+## <span style="color:#FF3333">13</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
