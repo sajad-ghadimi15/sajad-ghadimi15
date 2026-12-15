@@ -243,7 +243,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
   <img src="https://img.shields.io/badge/OPEN%203D%20SKYLINE-MODEL-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open my interactive 3D GitHub Skyline model" />
 </a>
 
-<sub>The model is generated automatically from my GitHub contribution graph. Open the STL file on GitHub to view it in 3D.</sub>
+<sub>The model is generated automatically from my GitHub contribution graph. Open the STL file on GitHub to view the interactive 3D model.</sub>
 
 </div>
 ---
