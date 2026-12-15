@@ -2,6 +2,13 @@
 
 <div align="center">
 
+<img width="100%" src="assets/sajad-banner.svg" alt="Sajad Ghadimi custom red and black profile banner" />
+
+</div>
+
+
+<div align="center">
+
 <a href="https://github.com/sajad-ghadimi15">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,25:240000,55:700000,100:FF2525&text=SAJAD%20GHADIMI&fontColor=FFFFFF&fontSize=60&fontAlignY=38&desc=STUDENT%20%7C%20PYTHON%20LEARNER%20%7C%20FUTURE%20DEVELOPER&descAlignY=60&descSize=15&animation=fadeIn" alt="Sajad Ghadimi header" />
 </a>
