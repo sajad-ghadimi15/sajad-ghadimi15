@@ -236,3 +236,25 @@ I'm still building my foundations, so I don't have projects ready to feature yet
     <img src="https://img.shields.io/badge/BACK%20TO%20TOP-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Back to top" />
   </a>
 </p>
+
+---
+
+<div align="center">
+
+## <span style="color:#FF3333">12</span> — PROFILE DEEP DIVE
+
+*More ways to explore my GitHub activity.*
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="GitHub profile summary and contribution overview" />
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sajad-ghadimi15&theme=github_dark" alt="Languages across repositories" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sajad-ghadimi15&theme=github_dark" alt="Most used commit languages" />
+
+<br/><br/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sajad-ghadimi15&theme=github_dark" alt="Additional GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sajad-ghadimi15&theme=github_dark&utcOffset=3.5" alt="GitHub productive time overview" />
+
+</div>
