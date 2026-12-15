@@ -154,7 +154,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 ## <span style="color:#FF3333">07</span> — GITHUB TROPHIES
 
-<img src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
+<img src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
 
 </div>
 
