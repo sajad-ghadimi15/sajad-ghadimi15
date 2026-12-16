@@ -129,17 +129,24 @@ class Sajad:
 
 ## <span style="color:#FF3333">03</span> — FEATURED WORK
 
+*Small Python projects. Real progress, one concept at a time.*
+
 </div>
 
-I'm still building my foundations, so I don't have projects ready to feature yet. This section will grow as I create and publish my first programs.
+| # | Project | What it practices |
+|:--:|:--|:--|
+| 01 | [**Variables Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/1-Variable%D9%80Practice.py) | Variables, storing values, combining strings, and printing output. |
+| 02 | [**String Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/2-String-Practice.py) | String indexing, slicing, and step-based slicing. |
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PROJECTS-UNDER%20CONSTRUCTION-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Projects under construction" />
+<a href="https://github.com/sajad-ghadimi15/Practice-Projects">
+  <img src="https://img.shields.io/badge/VIEW-ALL%20PYTHON%20PRACTICE%20PROJECTS-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="View all Python practice projects" />
+</a>
 
-**First projects are on the way.**
+<br/><br/>
 
-*Learning today. Building tomorrow.*
+*These are my first published exercises. More projects will be added as I learn.*
 
 </div>
 
@@ -230,7 +237,7 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 - [x] Start learning Python
 - [ ] Build a strong foundation in programming
 - [ ] Practice problem-solving
-- [ ] Create and publish my first projects
+- [x] Create and publish my first Python practice projects
 - [ ] Explore more tools and programming languages
 - [ ] Turn a personal idea into a major project
 - [ ] Grow into a professional software developer
