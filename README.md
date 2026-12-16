@@ -187,28 +187,15 @@ class Sajad:
 
 ## <span style="color:#FF3333">06</span> — CONTRIBUTION OVERVIEW
 
-*One more perspective on my GitHub journey.*
+*My GitHub activity, represented by the contribution calendar.*
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="GitHub profile summary and contribution overview" />
-
-<br/><br/>
-
-### CONTRIBUTION SNAKE
-
-<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated red GitHub contribution snake" />
+<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
 
 <br/><br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sajad-ghadimi15&theme=github_dark" alt="Repository languages breakdown" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sajad-ghadimi15&theme=github_dark" alt="Most used commit languages" />
-
-<br/><br/>
-
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sajad-ghadimi15&theme=github_dark" alt="GitHub statistics summary" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sajad-ghadimi15&theme=github_dark&utcOffset=3.5" alt="GitHub productive time overview" />
-
-
-<br/><br/>
+<a href="https://github.com/sajad-ghadimi15?tab=overview">
+  <img src="https://img.shields.io/badge/OPEN-GITHUB%20CONTRIBUTIONS-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open GitHub contributions" />
+</a>
 
 </div>
 
@@ -216,12 +203,23 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">07</span> — LANGUAGE DONUT CHART
+## <span style="color:#FF3333">07</span> — LANGUAGE & PROJECT BREAKDOWN
 
-*Two visual views of the languages in my repositories.*
+*Current snapshot of my Python practice repository.*
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Circular language distribution chart" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut-vertical&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=8" alt="Vertical circular language distribution chart" />
+</div>
+
+| Metric | Current result |
+|:--|:--|
+| Practice repository | [Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects) |
+| Published Python files | **2** |
+| Language currently practicing | **Python** |
+| Topics practiced | Variables, strings, indexing, and slicing |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CURRENT%20FOCUS-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Current focus Python" />
+<img src="https://img.shields.io/badge/PUBLISHED%20FILES-02-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Two published practice files" />
 
 </div>
 
