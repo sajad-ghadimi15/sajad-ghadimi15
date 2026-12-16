@@ -219,8 +219,8 @@ class Sajad:
 
 *Two visual views of the languages in my repositories.*
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Circular language distribution chart" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut-vertical&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=8" alt="Vertical circular language distribution chart" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Circular language distribution chart" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut-vertical&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=8" alt="Vertical circular language distribution chart" />
 
 </div>
 ---
