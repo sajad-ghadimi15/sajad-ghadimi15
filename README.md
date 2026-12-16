@@ -137,6 +137,7 @@ class Sajad:
 |:--:|:--|:--|
 | 01 | [**Variables Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/1-Variable%D9%80Practice.py) | Variables, storing values, combining strings, and printing output. |
 | 02 | [**String Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/2-String-Practice.py) | String indexing, slicing, and step-based slicing. |
+| 03 | [**List Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/3-List-practice.py) | Lists, indexing, `len()`, `append()`, and combining lists. |
 
 <div align="center">
 
