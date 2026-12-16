@@ -148,7 +148,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — GITHUB TROPHIES
+## <span style="color:#FF3333">04</span> — GITHUB TROPHIES
 
 <img src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
 
@@ -158,7 +158,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — CONTRIBUTION OVERVIEW
+## <span style="color:#FF3333">05</span> — CONTRIBUTION OVERVIEW
 
 *One more perspective on my GitHub journey.*
 
@@ -188,7 +188,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — LANGUAGE DONUT CHART
+## <span style="color:#FF3333">06</span> — LANGUAGE DONUT CHART
 
 *Two visual views of the languages in my repositories.*
 
@@ -200,7 +200,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">07</span> — THE ROAD AHEAD
 
 </div>
 
@@ -218,7 +218,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — CONNECT WITH ME
+## <span style="color:#FF3333">08</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
