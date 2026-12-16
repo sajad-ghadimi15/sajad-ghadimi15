@@ -186,6 +186,12 @@ I'm still building my foundations, so I don't have projects ready to feature yet
 
 <br/><br/>
 
+### CONTRIBUTION SNAKE
+
+<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated red GitHub contribution snake" />
+
+<br/><br/>
+
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sajad-ghadimi15&theme=github_dark" alt="Repository languages breakdown" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sajad-ghadimi15&theme=github_dark" alt="Most used commit languages" />
 
