@@ -127,35 +127,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — FEATURED WORK
-
-*Small Python projects. Real progress, one concept at a time.*
-
-</div>
-
-| # | Project | What it practices |
-|:--:|:--|:--|
-| 01 | [**Variables Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/1-Variable%D9%80Practice.py) | Variables, storing values, combining strings, and printing output. |
-| 02 | [**String Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/2-String-Practice.py) | String indexing, slicing, and step-based slicing. |
-| 03 | [**List Practice**](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/3-List-practice.py) | Lists, indexing, `len()`, `append()`, and combining lists. |
-
-<div align="center">
-
-<a href="https://github.com/sajad-ghadimi15/Practice-Projects">
-  <img src="https://img.shields.io/badge/VIEW-ALL%20PYTHON%20PRACTICE%20PROJECTS-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="View all Python practice projects" />
-</a>
-
-<br/><br/>
-
-*These are my first published exercises. More projects will be added as I learn.*
-
-</div>
-
----
-
-<div align="center">
-
-## <span style="color:#FF3333">04</span> — GITHUB ANALYTICS
+## <span style="color:#FF3333">03</span> — GITHUB ANALYTICS
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6&ring_color=9B111E" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Most used languages donut chart" />
@@ -176,7 +148,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">05</span> — GITHUB TROPHIES
+## <span style="color:#FF3333">03</span> — GITHUB TROPHIES
 
 <img src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
 
@@ -186,7 +158,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — CONTRIBUTION OVERVIEW
+## <span style="color:#FF3333">03</span> — CONTRIBUTION OVERVIEW
 
 *One more perspective on my GitHub journey.*
 
@@ -216,7 +188,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">07</span> — LANGUAGE DONUT CHART
+## <span style="color:#FF3333">03</span> — LANGUAGE DONUT CHART
 
 *Two visual views of the languages in my repositories.*
 
@@ -228,7 +200,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">08</span> — THE ROAD AHEAD
+## <span style="color:#FF3333">03</span> — THE ROAD AHEAD
 
 </div>
 
@@ -246,7 +218,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">09</span> — CONNECT WITH ME
+## <span style="color:#FF3333">03</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
