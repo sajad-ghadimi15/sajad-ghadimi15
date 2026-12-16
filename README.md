@@ -34,11 +34,7 @@
 
 ## SAJAD // RED SYSTEM
 
-*Four custom visual modules. One personal developer identity.*
-
-### MODULE 00 — DEVELOPER ID
-
-<img width="100%" src="assets/developer-id.svg" alt="Sajad Ghadimi developer identity card in a black and red terminal style" />
+*Three custom modules. One personal developer identity.*
 
 ### MODULE 01 — RED DIGITAL UNIVERSE
 
