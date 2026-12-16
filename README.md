@@ -198,27 +198,12 @@ class Sajad:
 </div>
 ---
 
-<div align="center">
-
-## <span style="color:#FF3333">07</span> — THE ROAD AHEAD
-
-</div>
-
-- [x] Set up my GitHub profile
-- [x] Start learning Python
-- [ ] Build a strong foundation in programming
-- [ ] Practice problem-solving
-- [x] Create and publish my first Python practice projects
-- [ ] Explore more tools and programming languages
-- [ ] Turn a personal idea into a major project
-- [ ] Grow into a professional software developer
-
 ---
 
 
 <div align="center">
 
-## <span style="color:#FF3333">08</span> — CONNECT WITH ME
+## <span style="color:#FF3333">07</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
