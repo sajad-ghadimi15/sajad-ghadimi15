@@ -188,14 +188,6 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — LANGUAGE DONUT CHART
-
-*Two visual views of the languages in my repositories.*
-
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Circular language distribution chart" />
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut-vertical&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=8" alt="Vertical circular language distribution chart" />
-
-</div>
 ---
 
 ---
@@ -203,7 +195,7 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">07</span> — CONNECT WITH ME
+## <span style="color:#FF3333">06</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
