@@ -99,7 +99,38 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">02</span> — LEARNING TOOLKIT
+<div align="center">
+
+## <span style="color:#FF3333">02</span> — SYSTEM BOOT LOG
+
+*Initializing Sajad's developer environment...*
+
+</div>
+
+```bash
+$ whoami
+sajad-ghadimi15
+
+$ current_focus
+Python | Programming Fundamentals | Git
+
+$ system_status
+[ ACTIVE ] Learning mode
+[ ACTIVE ] Building small projects
+[ NEXT   ] Turning ideas into software
+
+$ mission
+Learn. Experiment. Build something meaningful.
+```
+
+<div align="center">
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-9B111E?style=for-the-badge&logo=linux&logoColor=white" alt="System online" />
+<img src="https://img.shields.io/badge/ MODE-LEARNING-181818?style=for-the-badge&logo=github&logoColor=white" alt="Learning mode" />
+</div>
+
+---
+
+## <span style="color:#FF3333">03</span> — LEARNING TOOLKIT
 
 *The tools and skills I'm currently exploring.*
 
@@ -127,7 +158,27 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">03</span> — GITHUB ANALYTICS
+<div align="center">
+
+## <span style="color:#FF3333">04</span> — PROJECT VAULT
+
+*Small steps, real code. A look inside my practice repository.*
+
+<a href="https://github.com/sajad-ghadimi15/Practice-Projects">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=Practice-Projects&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Practice Projects repository card" />
+</a>
+
+| FILE | TOPIC |
+|:--|:--|
+| [01 — Variables](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/1-Variable%D9%80Practice.py) | Python variables |
+| [02 — Strings](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/2-String-Practice.py) | Working with text |
+| [03 — Lists](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/3-List-practice.py) | Working with collections |
+
+</div>
+
+---
+
+## <span style="color:#FF3333">05</span> — GITHUB ANALYTICS
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6&ring_color=9B111E" alt="GitHub statistics" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=donut&hide_border=true&bg_color=090909&title_color=FF4545&text_color=E6E6E6&langs_count=6" alt="Most used languages donut chart" />
@@ -148,7 +199,27 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">04</span> — GITHUB TROPHIES
+<div align="center">
+
+## <span style="color:#FF3333">06</span> — DEVELOPER MILESTONES
+
+*The journey is measured by what I learn and build — not just by numbers.*
+
+</div>
+
+| MILESTONE | STATUS |
+|:--|:--|
+| Start learning Python | COMPLETED |
+| Practice variables, strings and lists | IN PROGRESS |
+| Learn Git and GitHub workflow | IN PROGRESS |
+| Build a first complete Python project | NEXT |
+| Create a larger project from my own idea | FUTURE |
+
+> This roadmap is updated as I make real progress.
+
+---
+
+## <span style="color:#FF3333">07</span> — GITHUB TROPHIES
 
 <img src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
 
@@ -158,7 +229,36 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">05</span> — CONTRIBUTION OVERVIEW
+<div align="center">
+
+## <span style="color:#FF3333">08</span> — PYTHON CODE LAB
+
+*One small example from the language I'm learning.*
+
+</div>
+
+```python
+def build_ideas(ideas):
+    for idea in ideas:
+        print(f"Building: {idea}")
+
+my_ideas = [
+    "Learn the fundamentals",
+    "Practice problem solving",
+    "Create useful projects"
+]
+
+build_ideas(my_ideas)
+```
+
+<div align="center">
+<img src="https://img.shields.io/badge/CODE-LAB-181818?style=for-the-badge&logo=python&logoColor=FF4545" alt="Python code lab" />
+<img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Experimenting" />
+</div>
+
+---
+
+## <span style="color:#FF3333">09</span> — CONTRIBUTION OVERVIEW
 
 *One more perspective on my GitHub journey.*
 
@@ -195,7 +295,32 @@ class Sajad:
 
 <div align="center">
 
-## <span style="color:#FF3333">06</span> — CONNECT WITH ME
+<div align="center">
+
+## <span style="color:#FF3333">10</span> — THE FUTURE BUILD LAB
+
+*Ideas worth exploring as my skills grow.*
+
+</div>
+
+| PROJECT CONCEPT | MISSION |
+|:--|:--|
+| Personal command-line assistant | Automate small everyday tasks |
+| Smart study tracker | Organize learning goals and progress |
+| Personal knowledge dashboard | Keep useful notes and resources in one place |
+| A tool built around a real problem | Turn an original idea into software |
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NEXT%20CHAPTER-UNDER%20CONSTRUCTION-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Next chapter under construction" />
+
+*Ideas first. Skills next. Real projects after that.*
+
+</div>
+
+---
+
+## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
 <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
