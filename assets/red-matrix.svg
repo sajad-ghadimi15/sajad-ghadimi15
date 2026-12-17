@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">RED MATRIX — Sajad's digital code rain</title>
+<desc id="desc">A black and red animated digital matrix with falling streams of code, a central RED MATRIX title, and a system status panel.</desc>
+<defs>
+  <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#160000"/><stop offset=".48" stop-color="#050505"/><stop offset="1" stop-color="#100000"/></linearGradient>
+  <linearGradient id="line" x2="0" y2="1"><stop stop-color="#ffb0b0" stop-opacity="0"/><stop offset=".72" stop-color="#ff2929" stop-opacity=".85"/><stop offset="1" stop-color="#ff7777"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#7d1111" stroke-opacity=".16" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="18" fill="url(#grid)"/>
+<rect x="14" y="14" width="1172" height="392" rx="12" fill="none" stroke="#8f1010" stroke-opacity=".75"/>
+<g fill="#ff3434" font-family="monospace" font-size="17" opacity=".8">
+<g><text x="35" y="-30">01 10 11 00 1A 0F 10 01 11 00</text><animateTransform attributeName="transform" type="translate" from="0 -160" to="0 520" dur="7s" repeatCount="indefinite"/></g>
+<g><text x="125" y="-250">10 01 01 11 00 10 1F 00 11 01</text><animateTransform attributeName="transform" type="translate" from="0 -220" to="0 520" dur="9s" repeatCount="indefinite"/></g>
+<g><text x="225" y="-80">A0 01 10 11 01 00 10 01 11 0A</text><animateTransform attributeName="transform" type="translate" from="0 -300" to="0 520" dur="8s" repeatCount="indefinite"/></g>
+<g><text x="330" y="-180">11 00 10 01 01 10 11 00 10 01</text><animateTransform attributeName="transform" type="translate" from="0 -260" to="0 520" dur="10s" repeatCount="indefinite"/></g>
+<g><text x="455" y="-40">01 10 01 11 00 10 01 10 11 00</text><animateTransform attributeName="transform" type="translate" from="0 -180" to="0 520" dur="7.5s" repeatCount="indefinite"/></g>
+<g><text x="570" y="-210">10 11 00 01 10 01 11 00 10 01</text><animateTransform attributeName="transform" type="translate" from="0 -240" to="0 520" dur="8.5s" repeatCount="indefinite"/></g>
+<g><text x="690" y="-70">00 11 10 01 01 00 11 10 01 10</text><animateTransform attributeName="transform" type="translate" from="0 -200" to="0 520" dur="9.5s" repeatCount="indefinite"/></g>
+<g><text x="810" y="-260">11 01 00 10 10 11 00 01 10 01</text><animateTransform attributeName="transform" type="translate" from="0 -310" to="0 520" dur="7.8s" repeatCount="indefinite"/></g>
+<g><text x="930" y="-100">10 01 11 00 01 10 11 00 10 01</text><animateTransform attributeName="transform" type="translate" from="0 -170" to="0 520" dur="8.8s" repeatCount="indefinite"/></g>
+<g><text x="1050" y="-230">01 00 11 10 01 10 00 11 01 10</text><animateTransform attributeName="transform" type="translate" from="0 -280" to="0 520" dur="9.2s" repeatCount="indefinite"/></g>
+</g>
+<g stroke="url(#line)" stroke-width="2" opacity=".7">
+<path d="M72 0V420M165 0V420M275 0V420M390 0V420M510 0V420M630 0V420M750 0V420M870 0V420M990 0V420M1110 0V420"/>
+</g>
+<rect x="255" y="132" width="690" height="150" rx="12" fill="#050505" fill-opacity=".88" stroke="#a71919" stroke-width="1.5"/>
+<text x="600" y="174" text-anchor="middle" fill="#ff4545" font-family="monospace" font-size="18" letter-spacing="7">SAJAD // DIGITAL ENVIRONMENT</text>
+<text x="600" y="232" text-anchor="middle" fill="#fff" font-family="monospace" font-size="52" font-weight="700" letter-spacing="5" filter="url(#glow)">RED MATRIX</text>
+<text x="600" y="260" text-anchor="middle" fill="#ff7777" font-family="monospace" font-size="14" letter-spacing="3">LEARN  /  CODE  /  BUILD</text>
+<circle cx="285" cy="307" r="5" fill="#ff3030"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="302" y="312" fill="#ff7777" font-family="monospace" font-size="13">MATRIX STREAM: ACTIVE</text>
+<text x="915" y="312" fill="#ff7777" font-family="monospace" font-size="13" text-anchor="end">BUILD 001</text>
+<path d="M35 345H1165" stroke="#8f1010" stroke-opacity=".6"/>
+<text x="40" y="375" fill="#a33" font-family="monospace" font-size="12">01010011 01000001 01001010 01000001 01000100</text>
+<text x="1160" y="375" text-anchor="end" fill="#a33" font-family="monospace" font-size="12">PERSONAL PROFILE SYSTEM</text>
+</svg>
