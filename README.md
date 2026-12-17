@@ -34,7 +34,7 @@
 
 ## SAJAD // RED SYSTEM
 
-*Four custom modules. One personal developer identity.*
+*Three custom modules. One personal developer identity.*
 
 ### MODULE 01 — RED DIGITAL UNIVERSE
 
@@ -49,12 +49,6 @@
 ### MODULE 03 — COMMAND CENTER
 
 <img width="100%" src="assets/sajad-command-center.svg" alt="Sajad Command Center dashboard" />
-
-### MODULE 04 — RED MATRIX
-
-*An animated stream of code — the visual signature of the RED SYSTEM.*
-
-<img width="100%" src="assets/red-matrix.svg" alt="Animated red digital matrix with falling code streams" />
 
 <a href="https://github.com/sajad-ghadimi15?tab=repositories">
   <img src="https://img.shields.io/badge/OPEN-REPOSITORY%20CONTROL-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Open repositories" />
