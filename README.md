@@ -168,11 +168,7 @@ Learn. Experiment. Build something meaningful.
   <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=Practice-Projects&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Practice Projects repository card" />
 </a>
 
-| FILE | TOPIC |
-|:--|:--|
-| [01 — Variables](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/1-Variable%D9%80Practice.py) | Python variables |
-| [02 — Strings](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/2-String-Practice.py) | Working with text |
-| [03 — Lists](https://github.com/sajad-ghadimi15/Practice-Projects/blob/main/3-List-practice.py) | Working with collections |
+
 
 </div>
 
