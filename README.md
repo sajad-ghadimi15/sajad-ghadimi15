@@ -67,13 +67,13 @@
 
 </div>
 
-Hi, I'm **Sajad Ghadimi**, a student and beginner developer from **Iran**.
+Hi, I'm **Sajad Ghadimi**, a student and aspiring software developer from **Iran**.
 
-I'm at the beginning of my programming journey, with a strong interest in **Python** and programming in general. Right now, I'm focused on understanding the fundamentals, practicing consistently, and learning how to turn ideas into working code.
+I got into programming because I genuinely enjoy it and believe I have an aptitude for it. I'm particularly interested in **software development** and the process of turning ideas into real applications.
 
-My long-term goal is to become a professional software developer and build a major project of my own one day.
+Currently, I'm independently learning **Python**, building my programming fundamentals, and improving my skills through hands-on practice.
 
-> **Big goals are built one small step at a time.**
+I'm still exploring the possibilities of this field, but my long-term ambition is to become a successful software developer or entrepreneur and create something meaningful of my own.
 
 <details>
 <summary><b>Developer ID — a little about me in Python</b></summary>
@@ -82,15 +82,13 @@ My long-term goal is to become a professional software developer and build a maj
 class Sajad:
     name = "Sajad Ghadimi"
     location = "Iran"
-    role = "Student | Beginner Developer"
+    role = "Student | Aspiring Software Developer"
 
-    interests = ["Programming", "Python"]
-    currently_learning = ["Python", "Programming Fundamentals", "Git", "GitHub"]
+    interests = ["Programming", "Software Development"]
+    currently_learning = ["Python"]
 
-    long_term_goal = "Become a professional developer"
-    dream = "Build a big project of my own"
-
-    motto = "Stay curious. Keep building."
+    learning_style = "Self-taught"
+    long_term_goal = "Become a successful developer or entrepreneur"
 ```
 
 </details>
