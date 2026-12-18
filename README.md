@@ -445,6 +445,33 @@ WORKING DIRECTORY
 
 ---
 
+## EXTRA MODULES // LIVE GITHUB TELEMETRY
+
+*Five live indicators powered by GitHub. These values refresh from repository and workflow data rather than being manually typed.*
+
+<div align="center">
+
+### 01 / PRACTICE REPOSITORY — LAST COMMIT
+<img src="https://img.shields.io/github/last-commit/sajad-ghadimi15/Practice-Projects?label=LAST%20PRACTICE%20UPDATE&color=9B111E&labelColor=090909&style=for-the-badge" alt="Practice Projects last commit" />
+
+### 02 / PROFILE REPOSITORY — STAR COUNT
+<img src="https://img.shields.io/github/stars/sajad-ghadimi15/sajad-ghadimi15?label=PROFILE%20STARS&color=FF4545&labelColor=090909&style=for-the-badge" alt="Profile repository stars" />
+
+### 03 / PRACTICE REPOSITORY — FORK COUNT
+<img src="https://img.shields.io/github/forks/sajad-ghadimi15/Practice-Projects?label=PRACTICE%20FORKS&color=9B111E&labelColor=090909&style=for-the-badge" alt="Practice Projects forks" />
+
+### 04 / CONTRIBUTION SNAKE — WORKFLOW STATUS
+<img src="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/snake.yml/badge.svg?branch=main" alt="Contribution snake workflow status" />
+
+### 05 / 3D PROFILE — WORKFLOW STATUS
+<img src="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/profile-3d.yml/badge.svg?branch=main" alt="3D profile workflow status" />
+
+</div>
+
+<sub>Live badges depend on GitHub and Shields services. Workflow badges report the latest workflow status; they do not guarantee that every generated image is currently rendering.</sub>
+
+---
+
 ## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
 <div align="center">
