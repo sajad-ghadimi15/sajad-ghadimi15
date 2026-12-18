@@ -170,10 +170,10 @@ Learn. Experiment. Build something meaningful.
 
 ---
 
-## <span style="color:#FF3333">07</span> — GITHUB TROPHIES
+## <span style="color:#FF3333">07</span> — 3D CONTRIBUTION SYSTEM
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile trophies" width="100%" />
+  <img width="100%" src="profile-3d-contrib/profile-gitblock.svg" alt="GitHub 3D contribution block" />
 </div>
 
 ---
@@ -209,21 +209,11 @@ build_ideas(my_ideas)
 *Another perspective on my GitHub journey.*
 
 <div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="GitHub profile summary" />
-
-  <br/><br/>
-
   <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated red GitHub contribution snake" />
 
   <br/><br/>
-
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sajad-ghadimi15&theme=github_dark" alt="Repository languages" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sajad-ghadimi15&theme=github_dark" alt="Most committed languages" />
-
-  <br/><br/>
-
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sajad-ghadimi15&theme=github_dark" alt="GitHub summary statistics" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sajad-ghadimi15&theme=github_dark&utcOffset=3.5" alt="GitHub productive time" />
+  <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="Night view 3D contribution graph" />
+  <img width="49%" src="profile-3d-contrib/profile-season.svg" alt="Seasonal 3D contribution graph" />
 </div>
 
 ---
