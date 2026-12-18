@@ -13,6 +13,11 @@ on:
 permissions:
   contents: write
 
+# Share this group with profile-3d.yml so both workflows cannot push simultaneously.
+concurrency:
+  group: profile-visuals-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   skyline:
     runs-on: ubuntu-latest
