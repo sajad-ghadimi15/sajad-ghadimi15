@@ -291,6 +291,86 @@ build_ideas(my_ideas)
 
 ---
 
+## EXTRA MODULES // DEVELOPER TOOLBOX
+
+*Five additional profile features. These modules are intentionally unnumbered, so the existing section numbering and navigation anchors stay unchanged.*
+
+### ▸ MODULE A — LEARNING CONSOLE
+
+<details>
+<summary><b>Open current learning console</b></summary>
+
+| TRACK | CURRENT FOCUS |
+|:--|:--|
+| Main language | Python |
+| Core skills | Variables, data types, conditions, loops, functions |
+| Developer tools | VS Code, Git, GitHub |
+| Practice method | Write code, test it, understand errors, improve it |
+
+</details>
+
+### ▸ MODULE B — PYTHON CONCEPT MAP
+
+<div align="center">
+
+```text
+PYTHON
+  |
+  +-- Fundamentals
+  |     +-- Variables & Data Types
+  |     +-- Strings & Collections
+  |
+  +-- Program Flow
+  |     +-- Conditions
+  |     +-- Loops
+  |
+  +-- Reusable Code
+        +-- Functions
+        +-- Modules
+```
+
+</div>
+
+### ▸ MODULE C — BUILD PIPELINE
+
+<div align="center">
+
+| PHASE | ACTION |
+|:--:|:--|
+| 01 / PLAN | Understand the problem |
+| 02 / CODE | Write a small first version |
+| 03 / TEST | Run it with different inputs |
+| 04 / DEBUG | Find and fix mistakes |
+| 05 / IMPROVE | Clean up and document the result |
+
+</div>
+
+### ▸ MODULE D — PROBLEM-SOLVING PROTOCOL
+
+- **Understand:** What exactly should the program do?
+- **Break down:** Can the task be split into smaller steps?
+- **Attempt:** Try a solution before looking up the answer.
+- **Test:** Check normal, unusual, and incorrect inputs.
+- **Reflect:** Note what worked and what to improve next time.
+
+### ▸ MODULE E — TERMINAL IDENTITY
+
+```bash
+$ whoami
+sajad-ghadimi15
+
+$ learning --focus
+python
+
+$ git --version
+# Version control: part of the toolkit
+
+$ mission --next
+learn -> practice -> build
+```
+
+---
+
 ## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
 <div align="center">
