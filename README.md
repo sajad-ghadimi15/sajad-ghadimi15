@@ -371,6 +371,80 @@ learn -> practice -> build
 
 ---
 
+## EXTRA MODULES // RED LAB
+
+*Five more unnumbered modules. Existing numbered sections, links, and content remain untouched.*
+
+### ▸ MODULE F — QUICK COMMAND REFERENCE
+
+| COMMAND | PURPOSE |
+|:--|:--|
+| `python app.py` | Run a Python script |
+| `git status` | Check repository changes |
+| `git add .` | Stage current changes |
+| `git commit -m "message"` | Save a commit |
+| `git push` | Upload commits to the remote |
+
+### ▸ MODULE G — PYTHON MINI LAB
+
+```python
+def summarize_progress(topic, practice_days):
+    return f"{topic}: {practice_days} days of practice"
+
+print(summarize_progress("Python", 1))
+```
+
+<sub>A small illustrative example — not a progress counter.</sub>
+
+### ▸ MODULE H — PROJECT QUALITY CHECK
+
+- [ ] The problem and goal are clearly described.
+- [ ] The code runs without unexpected errors.
+- [ ] Variable and function names are understandable.
+- [ ] Important parts have useful comments or documentation.
+- [ ] A README explains how to run the project.
+
+### ▸ MODULE I — GIT WORKFLOW MAP
+
+<div align="center">
+
+```text
+WORKING DIRECTORY
+       |
+       v
+   git add
+       |
+       v
+ STAGING AREA
+       |
+       v
+  git commit
+       |
+       v
+ LOCAL REPOSITORY
+       |
+       v
+   git push
+       |
+       v
+  GITHUB REMOTE
+```
+
+</div>
+
+### ▸ MODULE J — NEXT BUILD TARGETS
+
+| TARGET | PURPOSE |
+|:--|:--|
+| CLI utility | Practice input, output, and functions |
+| File organizer | Learn paths and file handling |
+| Quiz application | Combine conditions, loops, and data |
+| Notes manager | Practice storing and retrieving information |
+
+*Targets are ideas for future practice, not completed projects.*
+
+---
+
 ## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
 <div align="center">
