@@ -21,6 +21,14 @@
 
 </div>
 
+<div align="center">
+
+### ▰ QUICK ACCESS // NAVIGATION DOCK
+
+[01 ABOUT](#01--about-me)　[02 BOOT LOG](#02--system-boot-log)　[03 TOOLKIT](#03--learning-toolkit)　[04 PROJECTS](#04--project-vault)　[05 ANALYTICS](#05--github-analytics)　[11 CONTACT](#11--connect-with-me)
+
+</div>
+
 ---
 
 <div align="center">
@@ -137,6 +145,19 @@ Learn. Experiment. Build something meaningful.
 
 ---
 
+## <span style="color:#FF3333">04.1</span> — FEATURED REPOSITORIES
+
+<div align="center">
+  <a href="https://github.com/sajad-ghadimi15/Practice-Projects">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=Practice-Projects&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Practice Projects repository" />
+  </a>
+  <a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=sajad-ghadimi15&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Profile README repository" />
+  </a>
+</div>
+
+---
+
 ## <span style="color:#FF3333">05</span> — GITHUB ANALYTICS
 
 <div align="center">
@@ -150,6 +171,15 @@ Learn. Experiment. Build something meaningful.
   <br/><br/>
 
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
+</div>
+
+---
+
+## <span style="color:#FF3333">05.1</span> — GITHUB TROPHY WALL
+
+<div align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub achievement trophies" />
+  <sub>Achievements update as GitHub activity and milestones change.</sub>
 </div>
 
 ---
@@ -204,6 +234,22 @@ build_ideas(my_ideas)
 
 ---
 
+## <span style="color:#FF3333">08.1</span> — DEVELOPER CODEX
+
+<div align="center">
+
+| CORE PRINCIPLE | HOW I APPLY IT |
+|:--|:--|
+| Curiosity | Explore how things work. |
+| Consistency | Practice in small, repeatable steps. |
+| Problem solving | Understand the problem before writing code. |
+| Experimentation | Test ideas, learn from errors, improve. |
+| Building | Turn what I learn into real projects. |
+
+</div>
+
+---
+
 ## <span style="color:#FF3333">09</span> — CONTRIBUTION OVERVIEW
 
 *Another perspective on my GitHub journey.*
@@ -214,6 +260,14 @@ build_ideas(my_ideas)
   <br/><br/>
   <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="Night view 3D contribution graph" />
   <img width="49%" src="profile-3d-contrib/profile-season.svg" alt="Seasonal 3D contribution graph" />
+</div>
+
+---
+
+## <span style="color:#FF3333">09.1</span> — PROFILE SUMMARY MATRIX
+
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="GitHub profile summary card" />
 </div>
 
 ---
