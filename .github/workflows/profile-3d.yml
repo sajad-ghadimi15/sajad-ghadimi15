@@ -4,12 +4,19 @@ on:
   push:
     branches:
       - main
+    paths:
+      - "README.md"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# Share this group with skyline.yml so both workflows cannot push simultaneously.
+concurrency:
+  group: profile-visuals-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -27,7 +34,7 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A .
+          git add -A profile-3d-contrib/
           if git commit -m "Update 3D contribution graph"; then
             git push
           fi
