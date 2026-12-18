@@ -297,7 +297,7 @@ build_ideas(my_ideas)
   <a href="https://github.com/sajad-ghadimi15"><img src="https://img.shields.io/badge/GITHUB-Follow-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://instagram.com/sajad_ghadimi15"><img src="https://img.shields.io/badge/INSTAGRAM-Follow-9B111E?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.com/users/1572347269691478117"><img src="https://img.shields.io/badge/DISCORD-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://www.reddit.com/user/sajad-ghadimi15/"><img src="https://img.shields.io/badge/REDDIT-Find%20Me-9B111E?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+  <a href="https://www.reddit.com/user/sajad_ghadimi15/"><img src="https://img.shields.io/badge/REDDIT-Find%20Me-9B111E?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
 
   <br/><br/>
 
