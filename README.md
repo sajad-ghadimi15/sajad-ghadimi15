@@ -178,8 +178,13 @@ Learn. Experiment. Build something meaningful.
 ## <span style="color:#FF3333">05.1</span> — GITHUB TROPHY WALL
 
 <div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub achievement trophies" />
-  <sub>Achievements update as GitHub activity and milestones change.</sub>
+
+  <img src="https://img.shields.io/github/followers/sajad-ghadimi15?label=FOLLOWERS&style=for-the-badge&color=FF4545&labelColor=090909&logo=github" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/sajad-ghadimi15?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=9B111E&labelColor=090909&logo=github" alt="GitHub stars" />
+  <img src="https://img.shields.io/github/repos/sajad-ghadimi15?label=PUBLIC%20REPOSITORIES&style=for-the-badge&color=FF4545&labelColor=090909&logo=github" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/STATUS-KEEP%20BUILDING-9B111E?style=for-the-badge&labelColor=090909&logo=github" alt="Keep building" />
+
+  <sub>Live GitHub profile indicators — values update as your public GitHub activity changes.</sub>
 </div>
 
 ---
