@@ -13,6 +13,7 @@
 
 <a href="https://github.com/sajad-ghadimi15?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-0B0B0B?style=for-the-badge&logo=github&logoColor=F87171&labelColor=0B0B0B" alt="Explore my work"/></a>
 <a href="https://github.com/sajad-ghadimi15/Practice-Projects"><img src="https://img.shields.io/badge/PYTHON%20JOURNEY-991B1B?style=for-the-badge&logo=python&logoColor=white" alt="Python journey"/></a>
+<a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/contribution-snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/sajad-ghadimi15/sajad-ghadimi15/contribution-snake.yml?style=for-the-badge&label=SNAKE%20WORKFLOW&logo=githubactions&logoColor=white&color=991B1B" alt="Contribution snake workflow status"/></a>
 <a href="https://github.com/sajad-ghadimi15?tab=followers"><img src="https://img.shields.io/github/followers/sajad-ghadimi15?style=for-the-badge&logo=github&label=FOLLOW&color=18181b&labelColor=18181b" alt="GitHub followers"/></a>
 
 <br/><br/>
