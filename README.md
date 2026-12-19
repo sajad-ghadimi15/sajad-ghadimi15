@@ -7,7 +7,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=340&color=0:050505,18:170505,48:390707,78:100303,100:050505&text=SAJAD%20GHADIMI&fontColor=F5F5F5&fontSize=64&fontAlignY=42&desc=BUILDING%20MY%20FUTURE%20ONE%20LINE%20AT%20A%20TIME&descSize=16&descAlignY=59&descColor=F87171&stroke=DC2626&strokeWidth=1.5&animation=twinkling" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=EF4444&center=true&vCenter=true&width=760&height=55&lines=HELLO%2C+WORLD+%3A%29;PYTHON+LEARNER+%7C+ASPIRING+DEVELOPER;LEARN.+BUILD.+BREAK.+FIX.+REPEAT.;TURNING+CURIOUSITY+INTO+CODE." alt="Animated typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=EF4444&center=true&vCenter=true&width=760&height=55&lines=HELLO%2C+WORLD+%3A%29;PYTHON+LEARNER+%7C+ASPIRING+DEVELOPER;LEARN.+BUILD.+BREAK.+FIX.+REPEAT.;TURNING+CURIOSITY+INTO+CODE." alt="Animated typing introduction" />
 
 <br/>
 
