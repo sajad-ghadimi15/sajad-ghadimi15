@@ -1,137 +1,309 @@
 <div align="center">
 
-<img width="100%" src="assets/profile-header.svg" alt="Sajad Ghadimi — Python learner and aspiring developer"/>
+<img src="assets/header.svg" width="100%" alt="Keep Building"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=EF4444&center=true&vCenter=true&width=760&height=55&lines=HELLO%2C+WORLD+%3A%29;PYTHON+LEARNER+%7C+ASPIRING+DEVELOPER;LEARN.+BUILD.+BREAK.+FIX.+REPEAT.;TURNING+CURIOSITY+INTO+CODE." alt="Animated introduction"/>
+<img src="assets/intro.svg" width="80%" alt="Sajad Ghadimi — Python learner"/>
 
-<a href="https://github.com/sajad-ghadimi15?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-0B0B0B?style=for-the-badge&logo=github&logoColor=F87171" alt="Explore my work"/></a>
-<a href="https://github.com/sajad-ghadimi15/Practice-Projects"><img src="https://img.shields.io/badge/PYTHON%20JOURNEY-991B1B?style=for-the-badge&logo=python&logoColor=white" alt="Python journey"/></a>
-<a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/contribution-snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/sajad-ghadimi15/sajad-ghadimi15/contribution-snake.yml?style=for-the-badge&label=SNAKE%20WORKFLOW&logo=githubactions&logoColor=white&color=991B1B" alt="Snake workflow status"/></a>
-<a href="https://github.com/sajad-ghadimi15?tab=followers"><img src="https://img.shields.io/github/followers/sajad-ghadimi15?style=for-the-badge&logo=github&label=FOLLOW&color=18181b&labelColor=18181b" alt="GitHub followers"/></a>
-
-<br/><br/>
-<b>INDEPENDENTLY LEARNING · CONSISTENTLY BUILDING · ALWAYS IMPROVING</b>
 <br/>
-<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=flat-square&color=991B1B&label=PROFILE+VIEWS" alt="Profile views"/>
+
+<a href="https://github.com/sajad-ghadimi15?tab=followers">
+  <img src="https://img.shields.io/github/followers/sajad-ghadimi15?label=FOLLOWERS&style=for-the-badge&color=DC2626&labelColor=0A0A0A" alt="Followers"/>
+</a>
+<img src="https://img.shields.io/github/stars/sajad-ghadimi15?label=STARS&style=for-the-badge&color=DC2626&labelColor=0A0A0A" alt="Stars"/>
+<img src="https://komarev.com/ghpvc/?username=sajad-ghadimi15&style=for-the-badge&color=DC2626&label=VISITORS" alt="Visitors"/>
 
 </div>
 
 ---
 
-<div align="center">
-<img width="100%" src="assets/about-section.svg" alt="About me section"/>
-</div>
-
-Hey, I'm **Sajad Ghadimi**, a beginner developer from Iran. I'm currently learning **Python** and the foundations of software development.
-
-I use this profile as a public learning log: a place for practice projects, experiments, notes, mistakes, and progress. My long-term goal is to become a professional developer and eventually build useful software of my own.
+<img src="assets/about-banner.svg" width="100%" alt="About Me"/>
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1000&color=FCA5A5&center=true&vCenter=true&width=650&height=35&lines=%24+python+--version;%24+git+status;%24+keep_learning%28%29;%24+build_something_meaningful%28%29" alt="Animated terminal commands"/>
+
+### \`> whoami\`
+
+**SAJAD GHADIMI** — Beginner Developer — Iran
+
+I'm at the beginning of my programming journey, learning **Python** and building a foundation in software development.
+I work with **Git**, **GitHub**, and **VS Code** on Windows.
+I enjoy understanding how things work under the hood, solving problems with code, and turning small ideas into working projects.
+
+My long-term goal is to grow into a professional developer and eventually build a technology company that creates useful products.
+
 </div>
 
-<details>
-<summary><b>▸ A little piece of my developer mindset</b></summary>
-
-```python
-class Sajad:
-    name = "Sajad Ghadimi"
-    username = "sajad-ghadimi15"
-    from_country = "Iran"
-
-    currently_learning = ["Python", "Git", "GitHub"]
-    interests = ["Software Development", "Problem Solving"]
-
-    def motto(self):
-        return "Progress over perfection."
-
-me = Sajad()
-print(me.motto())
-```
-</details>
-
----
-
-<div align="center">
-<img width="100%" src="assets/toolkit-section.svg" alt="Toolkit section"/>
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,windows&theme=dark" alt="Technologies and tools"/>
-<br/>
-<img src="https://img.shields.io/badge/PYTHON-Learning-991B1B?style=flat-square&logo=python&logoColor=white" alt="Python learning"/>
-<img src="https://img.shields.io/badge/GIT-Practicing-18181B?style=flat-square&logo=git&logoColor=F87171" alt="Git practice"/>
-<img src="https://img.shields.io/badge/GITHUB-Exploring-18181B?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/VS%20CODE-Using-18181B?style=flat-square&logo=visualstudiocode&logoColor=F87171" alt="VS Code"/>
-<br/>
-<sub>These are tools and topics I'm learning — not professional certifications.</sub>
-</div>
-
----
-
-<div align="center">
-<img width="100%" src="assets/projects-section.svg" alt="Project archive section"/>
-</div>
-
-<table>
+<table align="center">
 <tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/sajad-ghadimi15/Practice-Projects">01 · Practice Projects</a></h3>
-<img src="https://img.shields.io/badge/PYTHON-PLAYGROUND-991B1B?style=flat-square&logo=python&logoColor=white" alt="Python playground"/>
-A growing collection of small Python exercises and experiments. Each one helps strengthen programming fundamentals.
-<br/><br/><a href="https://github.com/sajad-ghadimi15/Practice-Projects">OPEN REPOSITORY →</a>
+<td align="center" width="25%">
+
+**Location**  
+Iran
+
 </td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/sajad-ghadimi15/git-learning-notes">02 · Git Learning Notes</a></h3>
-<img src="https://img.shields.io/badge/GIT-LEARNING%20LOG-18181B?style=flat-square&logo=git&logoColor=F87171" alt="Git learning log"/>
-My notes and explanations in Persian while learning Git, version control, and a better development workflow.
-<br/><br/><a href="https://github.com/sajad-ghadimi15/git-learning-notes">OPEN REPOSITORY →</a>
+<td align="center" width="25%">
+
+**Focus**  
+Python
+
 </td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3><a href="https://github.com/sajad-ghadimi15?tab=repositories">03 · More experiments</a></h3>
-I keep new repositories and experiments in my GitHub repository list as the learning journey grows.
-<br/><a href="https://github.com/sajad-ghadimi15?tab=repositories">BROWSE ALL REPOSITORIES →</a>
+<td align="center" width="25%">
+
+**Level**  
+Beginner
+
+</td>
+<td align="center" width="25%">
+
+**Goal**  
+Software Developer
+
 </td>
 </tr>
 </table>
 
 ---
 
+<img src="assets/focus-banner.svg" width="100%" alt="Current Focus"/>
+
+<table align="center">
+<tr>
+<td align="center" width="33%" valign="top">
+
+### LEARNING
+
+**Python Fundamentals**
+
+- Variables & data types
+- Conditionals
+- Loops
+- Functions
+
+</td>
+<td align="center" width="33%" valign="top">
+
+### PRACTICING
+
+**Git & GitHub**
+
+- Git commands
+- Repositories
+- Version control
+- Commit workflow
+
+</td>
+<td align="center" width="33%" valign="top">
+
+### EXPLORING
+
+**Software Development**
+
+- Project organization
+- Programming workflows
+- Problem-solving
+- Code structure
+
+</td>
+</tr>
+</table>
+
+---
+
+<img src="assets/toolkit-banner.svg" width="100%" alt="Toolkit"/>
+
 <div align="center">
-<img width="100%" src="assets/stats-section.svg" alt="GitHub statistics section"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&hide_border=true&bg_color=090909&title_color=EF4444&icon_color=F87171&text_color=E5E5E5&include_all_commits=true" alt="GitHub statistics"/>
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=sajad-ghadimi15&theme=dark&hide_border=true&background=090909&ring=DC2626&fire=F87171&currStreakLabel=F87171&sideLabels=E5E5E5&dates=9CA3AF" alt="GitHub contribution streak"/>
-<br/>
-<img width="72%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&hide_border=true&bg_color=090909&title_color=EF4444&text_color=E5E5E5&langs_count=8" alt="Most used languages"/>
-<br/>
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=090909&color=E5E5E5&line=DC2626&point=FCA5A5&area=true&area_color=7F1D1D&hide_border=true&custom_title=THE%20CONTRIBUTION%20TIMELINE" alt="Contribution activity graph"/>
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,windows&theme=dark" alt="Python, Git, GitHub, VS Code and Windows"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"/>
+
 </div>
 
 ---
 
+<img src="assets/projects-banner.svg" width="100%" alt="Featured Projects"/>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### \`01\` · Practice-Projects
+
+> A collection of small Python exercises, programming experiments, and practice projects. It documents my progress while learning programming fundamentals.
+
+| | |
+|---|---|
+| **Language** | Python |
+| **Category** | Learning / Practice |
+| **Status** | Active |
+| **Link** | [Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects) |
+
+</td>
+<td width="50%" valign="top">
+
+### \`02\` · git-learning-notes
+
+> A collection of notes and explanations about Git, version control, and GitHub. Written as part of my learning process.
+
+| | |
+|---|---|
+| **Topic** | Git & GitHub |
+| **Category** | Learning Notes |
+| **Status** | Active |
+| **Link** | [git-learning-notes](https://github.com/sajad-ghadimi15/git-learning-notes) |
+
+</td>
+</tr>
+</table>
+
+---
+
+<img src="assets/stats-banner.svg" width="100%" alt="GitHub Stats"/>
+
 <div align="center">
-<img width="100%" src="assets/roadmap-section.svg" alt="Learning path section"/>
 
-| Stage | Mission |
-|:--:|:--|
-| <img src="https://img.shields.io/badge/STARTED-991B1B?style=flat-square" alt="Started"/> | Begin learning Python |
-| <img src="https://img.shields.io/badge/ONGOING-7F1D1D?style=flat-square" alt="Ongoing"/> | Strengthen programming fundamentals |
-| <img src="https://img.shields.io/badge/NEXT-18181B?style=flat-square" alt="Next"/> | Build and finish complete Python projects |
-| <img src="https://img.shields.io/badge/FUTURE-18181B?style=flat-square" alt="Future"/> | Explore broader software development |
-| <img src="https://img.shields.io/badge/LONG_TERM-18181B?style=flat-square" alt="Long term"/> | Build useful software that solves real problems |
+<img src="https://github-readme-stats.vercel.app/api?username=sajad-ghadimi15&show_icons=true&theme=dark&bg_color=0A0A0A&title_color=DC2626&icon_color=EF4444&text_color=F5F5F5&border_color=1a1a1a" height="170" alt="GitHub statistics"/>
+<img src="https://github-readme-streak-stats.demolab.com/?user=sajad-ghadimi15&theme=dark&background=0A0A0A&ring=DC2626&fire=EF4444&currStreakLabel=F5F5F5&sideLabels=A1A1AA&dates=A1A1AA&border=1a1a1a" height="170" alt="Contribution streak"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=650&height=38&lines=THE+JOURNEY+IS+THE+PROJECT.;SMALL+STEPS.+REAL+PROGRESS.;STAY+CURIOUS.+KEEP+BUILDING." alt="Animated closing message"/>
+<br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sajad-ghadimi15&layout=compact&theme=dark&bg_color=0A0A0A&title_color=DC2626&text_color=F5F5F5&border_color=1a1a1a" height="150" alt="Top languages"/>
+
 </div>
 
 ---
 
+<img src="assets/roadmap-banner.svg" width="100%" alt="Learning Roadmap"/>
+
+<table align="center">
+<tr>
+<td width="33%" valign="top">
+
+### FOUNDATION
+
+**In Progress**
+
+- Python basics
+- Variables & types
+- Conditionals
+- Loops
+- Functions
+
+</td>
+<td width="33%" valign="top">
+
+### DEVELOPMENT
+
+**Next**
+
+- Problem-solving
+- Small complete projects
+- Git workflows
+- Code organization
+
+</td>
+<td width="33%" valign="top">
+
+### FUTURE
+
+**Planned**
+
+- Advanced concepts
+- Larger projects
+- Professional development
+- Product building
+
+</td>
+</tr>
+</table>
+
+---
+
+<img src="assets/contribution-banner.svg" width="100%" alt="Contributions"/>
+
 <div align="center">
-<h2>FIND ME AROUND THE WEB</h2>
-<a href="https://www.instagram.com/sajad_ghadimi15/"><img src="https://img.shields.io/badge/INSTAGRAM-0B0B0B?style=for-the-badge&logo=instagram&logoColor=F87171" alt="Instagram"/></a>
-<a href="https://discord.com/users/1572347269691478117"><img src="https://img.shields.io/badge/DISCORD-0B0B0B?style=for-the-badge&logo=discord&logoColor=F87171" alt="Discord"/></a>
-<a href="https://www.reddit.com/user/sajad_ghadimi15/"><img src="https://img.shields.io/badge/REDDIT-0B0B0B?style=for-the-badge&logo=reddit&logoColor=F87171" alt="Reddit"/></a>
-<br/><br/>
-<img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake"/>
-<br/><br/>
-<img width="100%" src="assets/profile-footer.svg" alt="Keep building"/>
-<sub>© Sajad Ghadimi · Learn in public. Build with purpose.</sub>
+
+<img src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+
 </div>
+
+---
+
+<img src="assets/achievements-banner.svg" width="100%" alt="Milestones"/>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%">
+
+### Python Practice
+
+Ongoing exercises and experiments
+
+</td>
+<td align="center" width="25%">
+
+### Git Notes
+
+Documented learning process
+
+</td>
+<td align="center" width="25%">
+
+### Public Repositories
+
+Learning projects on GitHub
+
+</td>
+<td align="center" width="25%">
+
+### Next Goal
+
+Build a complete small project
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+<img src="assets/learning-record-banner.svg" width="100%" alt="Learning Record"/>
+
+<div align="center">
+
+This profile is a record of my learning journey. I add practice work, notes, and projects as I learn new concepts and gain experience.
+
+</div>
+
+---
+
+<img src="assets/social-banner.svg" width="100%" alt="Connect"/>
+
+<div align="center">
+
+<a href="https://www.instagram.com/sajad_ghadimi15/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://discord.com/users/1572347269691478117">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</a>
+<a href="https://www.reddit.com/user/sajad_ghadimi15/">
+  <img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/>
+</a>
+<a href="https://github.com/sajad-ghadimi15">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+<img src="assets/footer.svg" width="100%" alt="Keep building"/>
