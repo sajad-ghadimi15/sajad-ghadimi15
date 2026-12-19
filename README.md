@@ -153,7 +153,99 @@ Learn. Experiment. Build something meaningful.
 
 <!-- AUTO:REPOSITORIES:START -->
 
-Repository data will be generated automatically by GitHub Actions.
+<div align="center">
+
+![Repository radar](https://img.shields.io/badge/REPOSITORY_RADAR-LIVE-FF3333?style=for-the-badge&labelColor=090909&logo=github&logoColor=white)
+
+<sub>Automatically collected from GitHub · Last scan: 2026-12-19 12:42 UTC · 2 public repositories indexed</sub>
+
+</div>
+
+This section is generated from repository metadata and file trees. It describes what GitHub can verify; it does not invent a project's purpose, roadmap, or implementation details.
+
+### <span style="color:#FF3333">PROJECT 01</span> / [git-learning-notes](https://github.com/sajad-ghadimi15/git-learning-notes)
+
+> As I watch the Git tutorial videos, I take notes, save them, and add them to this repository (the notebooks are in Persian).
+
+<details>
+<summary><b>Open repository intelligence · 20+ live data points</b></summary>
+
+| SIGNAL | GITHUB DATA |
+|:--|:--|
+| Repository | [git-learning-notes](https://github.com/sajad-ghadimi15/git-learning-notes) |
+| Created | 2026-12-17 |
+| Last metadata update | 2026-12-17 |
+| Last push | 2026-12-19 |
+| Main language | Not specified |
+| Language distribution | Not specified |
+| Visibility | public |
+| Default branch | main |
+| Branch count (first 100) | 1 |
+| Stars | 1 |
+| Forks | 0 |
+| Watchers | 1 |
+| Open issues | 0 |
+| Published releases (first 100) | 0 |
+| License | Not specified |
+| Topics | No topics added |
+| Tracked files | 2 |
+| Common file types | .md (2) |
+| Latest commit | Use automatically refreshed repository stats |
+| Latest commit date | 2026-12-19 |
+| Repository size | 5 KB (GitHub-reported) |
+| Archived | No |
+| Homepage | Not specified |
+
+</details>
+
+<div align="right"><a href="https://github.com/sajad-ghadimi15/git-learning-notes">EXPLORE SOURCE ↗</a></div>
+
+---
+
+### <span style="color:#FF3333">PROJECT 02</span> / [Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects)
+
+> I work on small projects every day for learning and review, and I add them to this repository.
+
+<details>
+<summary><b>Open repository intelligence · 20+ live data points</b></summary>
+
+| SIGNAL | GITHUB DATA |
+|:--|:--|
+| Repository | [Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects) |
+| Created | 2026-12-16 |
+| Last metadata update | 2026-12-16 |
+| Last push | 2026-12-19 |
+| Main language | Python |
+| Language distribution | Python (100%) |
+| Visibility | public |
+| Default branch | main |
+| Branch count (first 100) | 1 |
+| Stars | 1 |
+| Forks | 0 |
+| Watchers | 1 |
+| Open issues | 0 |
+| Published releases (first 100) | 0 |
+| License | Not specified |
+| Topics | No topics added |
+| Tracked files | 11 |
+| Common file types | .py (9), .md (1), .ini (1) |
+| Latest commit | Add automatically updating GitHub stats to README |
+| Latest commit date | 2026-12-19 |
+| Repository size | 11 KB (GitHub-reported) |
+| Archived | No |
+| Homepage | Not specified |
+
+</details>
+
+<div align="right"><a href="https://github.com/sajad-ghadimi15/Practice-Projects">EXPLORE SOURCE ↗</a></div>
+
+---
+
+<div align="center">
+
+[![All repositories](https://img.shields.io/badge/EXPLORE-ALL_REPOSITORIES-9B111E?style=for-the-badge&logo=github&labelColor=090909)](https://github.com/sajad-ghadimi15?tab=repositories)
+
+</div>
 
 <!-- AUTO:REPOSITORIES:END -->
 
