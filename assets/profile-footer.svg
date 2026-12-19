@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="t d">
+<title id="t">KEEP BUILDING.</title><desc id="d">ONE STEP AT A TIME.  /  SAJAD GHADIMI</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050505"/><stop offset=".55" stop-color="#170707"/><stop offset="1" stop-color="#310707"/></linearGradient>
+ <linearGradient id="line" x1="0" x2="1"><stop stop-color="#450a0a" stop-opacity="0"/><stop offset=".5" stop-color="#ef4444"/><stop offset="1" stop-color="#450a0a" stop-opacity="0"/></linearGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7f1d1d" stroke-opacity=".22" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="170" rx="12" fill="url(#bg)"/><rect width="1200" height="170" rx="12" fill="url(#grid)"/>
+<path d="M0 135H1200" stroke="url(#line)" stroke-width="2"/>
+<path d="M0 0H1200V7H0Z" fill="#ef4444" opacity=".85"/>
+<g fill="none" stroke="#ef4444" stroke-opacity=".5"><path d="M25 25h70v-10m-70 10v70h-10"/><path d="M1175 145h-70v10m70-10V75h10"/></g>
+<g font-family="Consolas,Monaco,monospace"><text x="64" y="76" fill="#f5f5f5" font-size="35" font-weight="700" letter-spacing="4">KEEP BUILDING.</text><text x="67" y="111" fill="#fca5a5" font-size="15" letter-spacing="3">ONE STEP AT A TIME.  /  SAJAD GHADIMI</text><text x="1110" y="95" fill="#ef4444" text-anchor="end" font-size="12" letter-spacing="2">SG / 07</text></g>
+<g fill="#ef4444" filter="url(#glow)"><circle cx="1080" cy="48" r="3"/><circle cx="1100" cy="48" r="3" opacity=".65"/><circle cx="1120" cy="48" r="3" opacity=".35"/></g>
+<path d="M940 0L1120 170M980 0L1160 170" stroke="#ef4444" stroke-opacity=".12" stroke-width="1"/>
+</svg>
