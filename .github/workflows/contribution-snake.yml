@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Generate contribution snake
+      - name: Generate red contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=%23FF0000&color_dots=%230D0D0D,%23380000,%23800000,%23CC0000,%23FF3333
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF0000&color_dots=%230D0D0D,%23380000,%23800000,%23CC0000,%23FF3333
 
       - name: Publish SVGs
         uses: crazy-max/ghaction-github-pages@v4
