@@ -545,7 +545,7 @@ WORKING DIRECTORY
 | <img src="https://img.shields.io/badge/01-PYTHON-9B111E?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> | <img src="https://img.shields.io/badge/02-GIT-181818?style=for-the-badge&logo=git&logoColor=FF4545" alt="Git" /> |
 |:--|:--|
 | Learning the language and its fundamentals. | Practicing version control and clean commit history. |
-| <img src="https://img.shields.io/badge/03-LOGIC-9B111E?style=for-the-badge&logo= abstr?&logoColor=white" alt="Programming logic" /> | <img src="https://img.shields.io/badge/04-BUILD-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="Building projects" /> |
+| <img src="https://img.shields.io/badge/03-LOGIC-9B111E?style=for-the-badge&logo=code&logoColor=white" alt="Programming logic" /> | <img src="https://img.shields.io/badge/04-BUILD-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="Building projects" /> |
 | Breaking problems into smaller steps. | Turning practice into useful small projects. |
 
 </div>
