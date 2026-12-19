@@ -488,7 +488,7 @@ WORKING DIRECTORY
 ### ▸ MODULE K — GITHUB TROPHY DISPLAY
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile achievements and trophies" />
+  <img src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile achievements and trophies" />
 </div>
 
 ### ▸ MODULE L — REPOSITORY RADAR
