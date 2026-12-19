@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="210" viewBox="0 0 1600 210" role="img" aria-labelledby="t d">
+<title id="t">The project archive</title><desc id="d">A wide dark red technical archive banner with abstract repository panels.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050505"/><stop offset=".6" stop-color="#170407"/><stop offset="1" stop-color="#050505"/></linearGradient><linearGradient id="r"><stop stop-color="#65000a"/><stop offset=".5" stop-color="#ff2738"/><stop offset="1" stop-color="#65000a"/></linearGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7a151f" stroke-opacity=".25"/></pattern></defs>
+<rect width="1600" height="210" rx="10" fill="url(#b)"/><rect width="1600" height="210" rx="10" fill="url(#p)"/><rect width="10" height="210" fill="url(#r)"/>
+<path d="M900 30H1110V170H900Z M1140 30H1350V170H1140Z M1380 30H1550V170H1380Z" fill="#10090a" stroke="#7f1822" stroke-width="2"/>
+<path d="M930 65H1080M930 88H1050M930 111H1065M1170 65H1320M1170 88H1290M1170 111H1305M1410 65H1520M1410 88H1500M1410 111H1515" stroke="#c41b2a" stroke-width="4" opacity=".75"/>
+<circle cx="950" cy="145" r="6" fill="#ff303f"/><circle cx="1190" cy="145" r="6" fill="#ff303f"/><circle cx="1430" cy="145" r="6" fill="#ff303f"/>
+<text x="66" y="55" fill="#ff515e" font-family="monospace" font-size="14" letter-spacing="5">02 / WORK IN PROGRESS</text>
+<text x="62" y="132" fill="#f5eeee" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="2">THE PROJECT ARCHIVE.</text>
+<text x="68" y="171" fill="#c18d91" font-family="monospace" font-size="15" letter-spacing="3">SMALL EXPERIMENTS  /  REAL LEARNING  /  FUTURE BUILDS</text>
+</svg>
