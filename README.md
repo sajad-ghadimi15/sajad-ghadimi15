@@ -265,7 +265,7 @@ build_ideas(my_ideas)
 *Another perspective on my GitHub journey.*
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg?v=red-20261219" alt="Animated red GitHub contribution snake" />
+  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg?v=red-20261220" alt="Animated red GitHub contribution snake" />
 
   <br/><br/>
   <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="Night view 3D contribution graph" />
@@ -471,7 +471,7 @@ WORKING DIRECTORY
 <img src="https://img.shields.io/github/forks/sajad-ghadimi15/Practice-Projects?label=PRACTICE%20FORKS&color=9B111E&labelColor=090909&style=for-the-badge" alt="Practice Projects forks" />
 
 ### 04 / CONTRIBUTION SNAKE — WORKFLOW STATUS
-<img src="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/snake.yml/badge.svg?branch=main" alt="Contribution snake workflow status" />
+<img src="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/contribution-snake.yml/badge.svg?branch=main" alt="Contribution snake workflow status" />
 
 ### 05 / 3D PROFILE — WORKFLOW STATUS
 <img src="https://github.com/sajad-ghadimi15/sajad-ghadimi15/actions/workflows/profile-3d.yml/badge.svg?branch=main" alt="3D profile workflow status" />
