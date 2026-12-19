@@ -178,6 +178,11 @@ Learn. Experiment. Build something meaningful.
 ## <span style="color:#FF3333">05.1</span> — GITHUB TROPHY WALL
 
 <div align="center">
+  <img width="100%" src="https://gitshine.com/trophy?username=sajad-ghadimi15&theme=onedark&column=7&no-frame=true&no-bg=true" alt="GitHub achievement trophies" />
+</div>
+
+
+<div align="center">
 
   <img src="https://img.shields.io/github/followers/sajad-ghadimi15?label=FOLLOWERS&style=for-the-badge&color=FF4545&labelColor=090909&logo=github" alt="GitHub followers" />
   <img src="https://img.shields.io/github/stars/sajad-ghadimi15?affiliations=OWNER&label=TOTAL%20STARS&style=for-the-badge&color=9B111E&labelColor=090909&logo=github" alt="GitHub stars" />
@@ -260,7 +265,7 @@ build_ideas(my_ideas)
 *Another perspective on my GitHub journey.*
 
 <div align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg" alt="Animated red GitHub contribution snake" />
+  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/output/github-contribution-grid-snake.svg?v=red-20261219" alt="Animated red GitHub contribution snake" />
 
   <br/><br/>
   <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="Night view 3D contribution graph" />
