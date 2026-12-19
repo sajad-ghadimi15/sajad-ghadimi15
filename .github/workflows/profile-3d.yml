@@ -36,5 +36,7 @@ jobs:
           git config user.email github-actions@github.com
           git add -A profile-3d-contrib/
           if git commit -m "Update 3D contribution graph"; then
+            # Rebase the generated commit onto the latest main before pushing.
+            git pull --rebase origin main
             git push
           fi
