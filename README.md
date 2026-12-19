@@ -483,28 +483,26 @@ WORKING DIRECTORY
 
 ## <span style="color:#FF3333">10.1</span> — LIVE PROFILE EXPANSION
 
-*Additional profile modules. Existing sections above already cover live statistics, contribution activity, language distribution, streaks, typing animation, visitor count, featured projects, and commit tracking.*
+*Extra profile modules for achievements, repositories, learning progress, and the development workflow.*
 
 ### ▸ MODULE K — GITHUB TROPHY DISPLAY
 
 <div align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile achievements and trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=onedark&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub profile achievements and trophies" />
 </div>
 
-### ▸ MODULE L — LATEST REPOSITORY RADAR
+### ▸ MODULE L — REPOSITORY RADAR
 
 <div align="center">
   <a href="https://github.com/sajad-ghadimi15?tab=repositories">
-    <img src="https://img.shields.io/badge/OPEN-LATEST%20REPOSITORIES-9B111E?style=for-the-badge&logo=github&logoColor=white&labelColor=090909" alt="Open latest repositories" />
+    <img src="https://img.shields.io/badge/OPEN-ALL%20REPOSITORIES-9B111E?style=for-the-badge&logo=github&logoColor=white&labelColor=090909" alt="Open all repositories" />
   </a>
   <a href="https://github.com/sajad-ghadimi15/Practice-Projects">
-    <img src="https://img.shields.io/badge/FEATURED-Practice--Projects-FF4545?style=for-the-badge&logo=github&logoColor=white&labelColor=090909" alt="Featured Practice Projects repository" />
+    <img src="https://img.shields.io/badge/OPEN-PRACTICE%20PROJECTS-FF4545?style=for-the-badge&logo=github&logoColor=white&labelColor=090909" alt="Open Practice Projects repository" />
   </a>
 </div>
 
 ### ▸ MODULE M — PYTHON LEARNING PROGRESS
-
-<div align="center">
 
 | LEARNING TRACK | CURRENT STATUS |
 |:--|:--|
@@ -514,9 +512,7 @@ WORKING DIRECTORY
 | Functions and modules | NEXT LEARNING STAGE |
 | Building complete Python projects | FUTURE TARGET |
 
-</div>
-
-<sub>Progress is self-reported and intentionally has no invented percentage. Update this table as each topic is learned and practiced.</sub>
+<sub>Progress is self-reported. Status labels describe the current learning stage, not automated GitHub metrics.</sub>
 
 ### ▸ MODULE N — DEVELOPER TERMINAL
 
