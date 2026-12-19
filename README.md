@@ -151,14 +151,11 @@ Learn. Experiment. Build something meaningful.
 
 ## <span style="color:#FF3333">04.1</span> — FEATURED REPOSITORIES
 
-<div align="center">
-  <a href="https://github.com/sajad-ghadimi15/Practice-Projects">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=Practice-Projects&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Practice Projects repository" />
-  </a>
-  <a href="https://github.com/sajad-ghadimi15/sajad-ghadimi15">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=sajad-ghadimi15&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Profile README repository" />
-  </a>
-</div>
+<!-- AUTO:REPOSITORIES:START -->
+
+Repository data will be generated automatically by GitHub Actions.
+
+<!-- AUTO:REPOSITORIES:END -->
 
 <div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
