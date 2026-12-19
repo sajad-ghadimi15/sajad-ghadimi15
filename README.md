@@ -7,6 +7,10 @@
 </div>
 
 <div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-control-center.svg" alt="Custom red and black developer control center dashboard" />
+</div>
+
+<div align="center">
 
   [![Location](https://img.shields.io/badge/LOCATION-Iran-8B0000?style=for-the-badge&logo=googlemaps&logoColor=white)](#-01--about-me)
   [![Status](https://img.shields.io/badge/STATUS-LEARNING-9B111E?style=for-the-badge&logo=github&logoColor=white)](#-02--system-boot-log)
@@ -29,7 +33,7 @@
 
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 <div align="center">
 
@@ -56,7 +60,7 @@
 
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">01</span> — ABOUT ME
 
@@ -86,7 +90,7 @@ class Sajad:
 
 </details>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">02</span> — SYSTEM BOOT LOG
 
@@ -111,7 +115,7 @@ Learn. Experiment. Build something meaningful.
   <img src="https://img.shields.io/badge/MODE-LEARNING-181818?style=for-the-badge&logo=github&logoColor=white" alt="Learning mode" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">03</span> — LEARNING TOOLKIT
 
@@ -131,7 +135,7 @@ Learn. Experiment. Build something meaningful.
 
 > This is a learning map, not a claim of professional experience. It will naturally grow as I improve.
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">04</span> — PROJECT VAULT
 
@@ -143,7 +147,7 @@ Learn. Experiment. Build something meaningful.
   </a>
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">04.1</span> — FEATURED REPOSITORIES
 
@@ -156,7 +160,7 @@ Learn. Experiment. Build something meaningful.
   </a>
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">05</span> — GITHUB ANALYTICS
 
@@ -173,7 +177,7 @@ Learn. Experiment. Build something meaningful.
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">05.1</span> — GITHUB TROPHY WALL
 
@@ -187,7 +191,7 @@ Learn. Experiment. Build something meaningful.
   <sub>Live GitHub profile indicators — values update as your public GitHub activity changes.</sub>
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">06</span> — DEVELOPER MILESTONES
 
@@ -203,7 +207,7 @@ Learn. Experiment. Build something meaningful.
 
 > This roadmap is updated as I make real progress.
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">07</span> — 3D CONTRIBUTION SYSTEM
 
@@ -211,7 +215,7 @@ Learn. Experiment. Build something meaningful.
   <img width="100%" src="profile-3d-contrib/profile-gitblock.svg" alt="GitHub 3D contribution block" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">08</span> — PYTHON CODE LAB
 
@@ -237,7 +241,7 @@ build_ideas(my_ideas)
   <img src="https://img.shields.io/badge/STATUS-EXPERIMENTING-9B111E?style=for-the-badge&logo=github&logoColor=white" alt="Experimenting" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">08.1</span> — DEVELOPER CODEX
 
@@ -253,7 +257,7 @@ build_ideas(my_ideas)
 
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">09</span> — CONTRIBUTION OVERVIEW
 
@@ -267,7 +271,7 @@ build_ideas(my_ideas)
   <img width="49%" src="profile-3d-contrib/profile-season.svg" alt="Seasonal 3D contribution graph" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">09.1</span> — PROFILE SUMMARY MATRIX
 
@@ -275,7 +279,7 @@ build_ideas(my_ideas)
   <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sajad-ghadimi15&theme=github_dark" alt="GitHub profile summary card" />
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">10</span> — THE FUTURE BUILD LAB
 
@@ -294,7 +298,7 @@ build_ideas(my_ideas)
   *Ideas first. Skills next. Real projects after that.*
 </div>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## EXTRA MODULES // DEVELOPER TOOLBOX
 
@@ -374,7 +378,7 @@ $ mission --next
 learn -> practice -> build
 ```
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## EXTRA MODULES // RED LAB
 
@@ -448,7 +452,7 @@ WORKING DIRECTORY
 
 *Targets are ideas for future practice, not completed projects.*
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## EXTRA MODULES // LIVE GITHUB TELEMETRY
 
@@ -475,7 +479,7 @@ WORKING DIRECTORY
 
 <sub>Live badges depend on GitHub and Shields services. Workflow badges report the latest workflow status; they do not guarantee that every generated image is currently rendering.</sub>
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
 
 ## <span style="color:#FF3333">10.1</span> — LIVE PROFILE EXPANSION
 
@@ -532,7 +536,61 @@ WORKING DIRECTORY
    learn -> practice -> build -> improve
 ```
 
----
+<div align="center"><img width="100%" src="https://raw.githubusercontent.com/sajad-ghadimi15/sajad-ghadimi15/main/assets/red-section-divider.svg" alt="Red system section divider" /></div>
+
+## <span style="color:#FF3333">10.2</span> — DEVELOPER WORKSPACE
+
+<div align="center">
+
+| <img src="https://img.shields.io/badge/01-PYTHON-9B111E?style=for-the-badge&logo=python&logoColor=white" alt="Python" /> | <img src="https://img.shields.io/badge/02-GIT-181818?style=for-the-badge&logo=git&logoColor=FF4545" alt="Git" /> |
+|:--|:--|
+| Learning the language and its fundamentals. | Practicing version control and clean commit history. |
+| <img src="https://img.shields.io/badge/03-LOGIC-9B111E?style=for-the-badge&logo= abstr?&logoColor=white" alt="Programming logic" /> | <img src="https://img.shields.io/badge/04-BUILD-181818?style=for-the-badge&logo=github&logoColor=FF4545" alt="Building projects" /> |
+| Breaking problems into smaller steps. | Turning practice into useful small projects. |
+
+</div>
+
+## <span style="color:#FF3333">10.3</span> — THE BUILD PROTOCOL
+
+<div align="center">
+
+```text
+   [ IDEA ]
+      |
+      v
+ [ UNDERSTAND ] ---> Define the problem
+      |
+      v
+   [ DESIGN ] -----> Plan a simple solution
+      |
+      v
+    [ CODE ] ------> Build the first version
+      |
+      v
+    [ TEST ] ------> Check expected behavior
+      |
+      v
+   [ IMPROVE ] ----> Refine and document
+      |
+      v
+  [ NEXT VERSION ]
+```
+
+</div>
+
+## <span style="color:#FF3333">10.4</span> — EXPERIMENT ARCHIVE
+
+*An evolving list of small software ideas to explore while learning.*
+
+| EXPERIMENT | WHAT IT CAN TEACH |
+|:--|:--|
+| Terminal utility | Functions, input/output and program flow |
+| File organizer | Working with folders and files |
+| Quiz application | Conditions, loops and data structures |
+| Personal notes tool | Saving, reading and organizing information |
+| Mini dashboard | Combining modules and presenting information |
+
+<sub>These are learning ideas, not completed or published projects.</sub>
 
 ## <span style="color:#FF3333">11</span> — CONNECT WITH ME
 
