@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="210" viewBox="0 0 1600 210" role="img" aria-labelledby="t d">
+<title id="t">Behind the code</title><desc id="d">Wide black and crimson abstract technical banner for the about section.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080808"/><stop offset=".55" stop-color="#1b0508"/><stop offset="1" stop-color="#050505"/></linearGradient><linearGradient id="r"><stop stop-color="#5a0009"/><stop offset=".5" stop-color="#ed1c2e"/><stop offset="1" stop-color="#5a0009"/></linearGradient><pattern id="p" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#68131a" stroke-opacity=".3"/></pattern></defs>
+<rect width="1600" height="210" rx="10" fill="url(#b)"/><rect width="1600" height="210" rx="10" fill="url(#p)"/><rect width="10" height="210" fill="url(#r)"/>
+<path d="M0 170H1600M0 176H1600" stroke="#9e1722" opacity=".55"/>
+<path d="M1000 0L1210 210M1100 0L1310 210M1200 0L1410 210M1300 0L1510 210" stroke="#9c111c" stroke-width="2" opacity=".4"/>
+<path d="M1230 0H1600V210H1430Z" fill="#26060a" opacity=".5"/>
+<text x="66" y="55" fill="#ff515e" font-family="monospace" font-size="14" letter-spacing="5">01 / THE PERSON BEHIND THE CODE</text>
+<text x="62" y="132" fill="#f5eeee" font-family="Arial,sans-serif" font-size="64" font-weight="800" letter-spacing="1">NOT AN EXPERT. A BUILDER IN PROGRESS.</text>
+<text x="68" y="171" fill="#c18d91" font-family="monospace" font-size="15" letter-spacing="3">CURIOSITY FIRST  /  PROGRESS THROUGH PRACTICE</text>
+<path d="M1450 42H1530V122H1450Z" fill="none" stroke="#e11d2e" stroke-width="2"/><path d="M1470 62H1550V142H1470Z" fill="none" stroke="#6d1119" stroke-width="2"/>
+</svg>
