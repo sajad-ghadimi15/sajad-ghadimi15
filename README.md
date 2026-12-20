@@ -23,9 +23,20 @@
 
 <div align="center">
 
-### ▰ QUICK ACCESS // NAVIGATION DOCK
+### ▰ `QUICK ACCESS // NAVIGATION DOCK`
 
-[01 ABOUT](#01--about-me)　[02 BOOT LOG](#02--system-boot-log)　[03 TOOLKIT](#03--learning-toolkit)　[04 PROJECTS](#04--project-vault)　[05 ANALYTICS](#05--github-analytics)　[11 CONTACT](#11--connect-with-me)
+<table align="center">
+  <tr>
+    <td align="center"><a href="#01--about-me">🔴 <b>01 // ABOUT</b></a></td>
+    <td align="center"><a href="#02--system-boot-log">⚡ <b>02 // BOOT LOG</b></a></td>
+    <td align="center"><a href="#03--learning-toolkit">⌘ <b>03 // TOOLKIT</b></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="#04--project-vault">📁 <b>04 // PROJECTS</b></a></td>
+    <td align="center"><a href="#05--github-analytics">▥ <b>05 // ANALYTICS</b></a></td>
+    <td align="center"><a href="#11--connect-with-me">✉ <b>11 // CONTACT</b></a></td>
+  </tr>
+</table>
 
 </div>
 
