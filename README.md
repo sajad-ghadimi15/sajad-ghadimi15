@@ -101,7 +101,7 @@ A few places where I keep my learning and practice:
   <br/><br/>
   <img width="78%" src="https://streak-stats.demolab.com?user=sajad-ghadimi15&theme=dark&hide_border=true&background=090909&ring=FF2525&fire=FF4545&currStreakLabel=FF4545&sideLabels=E6E6E6&dates=AAAAAA" alt="GitHub contribution streak" />
   <br/><br/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
 ## CONTRIBUTION SYSTEM
