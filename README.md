@@ -84,9 +84,6 @@ A few places where I keep my learning and practice:
   <a href="https://github.com/sajad-ghadimi15/git-learning-notes">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=git-learning-notes&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Git Learning Notes" />
   </a>
-  <a href="https://github.com/sajad-ghadimi15/git-practice">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=git-practice&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Git Practice" />
-  </a>
 </div>
 
 - **[Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects):** small Python exercises, organized as I learn new concepts.
