@@ -68,14 +68,6 @@ class Sajad:
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
-## GITHUB TROPHIES
-
-<div align="center">
-
-[![GitHub Profile Trophies](https://gitshine.com/trophy?username=sajad-ghadimi15&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=12)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 ## CONTRIBUTION SYSTEM
 
 <div align="center">
