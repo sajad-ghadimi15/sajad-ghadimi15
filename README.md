@@ -73,18 +73,6 @@ class Sajad:
 
 > These are learning areas, not claims of professional experience. The list will grow as I gain experience.
 
-A few places where I keep my learning and practice:
-
-<div align="center">
-  <a href="https://github.com/sajad-ghadimi15/Practice-Projects">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=Practice-Projects&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Practice Projects" />
-  </a>
-  <a href="https://github.com/sajad-ghadimi15/git-learning-notes">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=sajad-ghadimi15&repo=git-learning-notes&hide_border=true&bg_color=090909&title_color=FF4545&icon_color=FF2525&text_color=E6E6E6" alt="Git Learning Notes" />
-  </a>
-</div>
-
-
 ## GITHUB ANALYTICS
 
 <div align="center">
