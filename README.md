@@ -73,8 +73,6 @@ class Sajad:
 
 > These are learning areas, not claims of professional experience. The list will grow as I gain experience.
 
-## REPOSITORIES
-
 A few places where I keep my learning and practice:
 
 <div align="center">
