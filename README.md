@@ -63,15 +63,6 @@ class Sajad:
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Python, Git, GitHub and VS Code" />
 </div>
 
-| Area | Current focus |
-|:--|:--|
-| Python | Core syntax, data types, collections, loops and functions |
-| Problem solving | Breaking problems into smaller steps |
-| Git | Practicing version control and commits |
-| GitHub | Repositories, README files and workflows |
-| Projects | Turning lessons into small practice programs |
-
-> These are learning areas, not claims of professional experience. The list will grow as I gain experience.
 
 ## GITHUB ANALYTICS
 
