@@ -2,7 +2,7 @@
 <a id="top"></a>
 
 <div align="center">
-  <img width="100%" src="assets/sajad-banner.svg" alt="Sajad Ghadimi — red and black developer banner" />
+  <img width="100%" src="assets/sajad-banner.svg?v=6779bf4" alt="Sajad Ghadimi — red and black developer banner" />
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FF4545&center=true&vCenter=true&width=780&lines=Hello%2C+World!+I'm+Sajad.;Student+%26+Aspiring+Software+Developer.;Learning+Python+step+by+step.;Learn+%7C+Practice+%7C+Build+%7C+Repeat" alt="Animated introduction" />
 </div>
