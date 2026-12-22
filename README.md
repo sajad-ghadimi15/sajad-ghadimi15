@@ -31,13 +31,13 @@
 
 ## ABOUT ME
 
-Hi, I'm **Sajad Ghadimi**, a student from **Iran** and an aspiring software developer.
+Hi, I'm **Sajad Ghadimi** — a student from **Iran** with a growing interest in software development.
 
-I'm interested in programming because I enjoy turning ideas and curiosity into things that work. My current focus is learning **Python**, understanding programming fundamentals, and improving through small hands-on projects.
+I'm drawn to programming because I enjoy exploring how things work, solving problems, and turning ideas into something useful. Right now, I'm building my foundations in **Python** and learning through practice, small projects, and steady progress.
 
-I believe in learning honestly: I'm at the beginning of the journey, and this profile is a record of the things I study, practice, and build along the way.
+This GitHub profile is where I document that journey: the concepts I'm learning, the experiments I try, and the projects I build along the way.
 
-**Long-term direction:** become a capable software developer, create useful products, and eventually build something of my own.
+My long-term goal is to become a skilled software developer and create useful products that make a positive difference.
 
 <details>
 <summary><b>Developer ID // Python edition</b></summary>
