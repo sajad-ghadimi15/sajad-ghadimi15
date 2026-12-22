@@ -119,7 +119,6 @@ A few places where I keep my learning and practice:
   <br/><br/>
   <br/>
   <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution night view" />
-  <img width="49%" src="profile-3d-contrib/profile-season.svg" alt="3D seasonal contribution graph" />
 </div>
 
 ## MILESTONES
