@@ -34,7 +34,7 @@ jobs:
 
       - name: Commit updated graphic
         run: |
-          if git diff --quiet -- assets/achievement-progress.svg; then
+          if [ -z "$(git status --porcelain -- assets/achievement-progress.svg)" ]; then
             echo "Achievement progress has not changed."
             exit 0
           fi
