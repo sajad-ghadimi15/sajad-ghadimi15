@@ -1,6 +1,10 @@
 name: Update achievement progress
 
 on:
+  push:
+    paths:
+      - '.github/workflows/achievement-progress.yml'
+      - '.github/scripts/generate_achievement_progress.py'
   workflow_dispatch:
   schedule:
     - cron: "0 8 * * 1"
