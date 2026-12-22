@@ -115,16 +115,6 @@ A few places where I keep my learning and practice:
   <img width="49%" src="profile-3d-contrib/profile-night-view.svg" alt="3D contribution night view" />
 </div>
 
-## MILESTONES
-
-| Milestone | Status |
-|:--|:--|
-| Start learning Python | Completed |
-| Practice variables, strings and collections | In progress |
-| Learn loops and functions | In progress |
-| Build a complete beginner Python project | Next |
-| Develop an original software idea | Future |
-
 ## CONNECT
 
 <div align="center">
