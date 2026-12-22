@@ -21,14 +21,6 @@
 
 ---
 
-<div align="center">
-
-### ▰ QUICK ACCESS // NAVIGATION DOCK
-
-| [01 // ABOUT](#about-me) | [02 // LEARNING](#learning) | [03 // REPOSITORIES](#repositories) | [04 // ANALYTICS](#github-analytics) | [05 // CONTACT](#connect) |
-
-</div>
-
 ## ABOUT ME
 
 Hi, I'm **Sajad Ghadimi** — a student from **Iran** with a growing interest in software development.
