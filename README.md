@@ -86,9 +86,6 @@ A few places where I keep my learning and practice:
   </a>
 </div>
 
-- **[Practice-Projects](https://github.com/sajad-ghadimi15/Practice-Projects):** small Python exercises, organized as I learn new concepts.
-- **[git-practice](https://github.com/sajad-ghadimi15/git-practice):** a workspace for hands-on Git practice.
-- **[git-learning-notes](https://github.com/sajad-ghadimi15/git-learning-notes):** personal notes that document what I learn about Git.
 
 ## GITHUB ANALYTICS
 
