@@ -104,6 +104,18 @@ A few places where I keep my learning and practice:
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sajad-ghadimi15&bg_color=090909&color=FF4545&line=9B111E&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph" />
 </div>
 
+## ACHIEVEMENT PROGRESS
+
+<div align="center">
+  <a href="https://gh-achievements.vercel.app/result?u=sajad-ghadimi15">
+    <img width="100%" src="assets/achievement-progress.svg" alt="GitHub achievement trophies and progress bars" />
+  </a>
+  <br/>
+  <a href="https://gh-achievements.vercel.app/result?u=sajad-ghadimi15">OPEN LIVE ACHIEVEMENT TRACKER</a>
+</div>
+
+> Achievement counts are generated automatically from public GitHub data and refreshed weekly. Some achievements do not have a publicly countable progress rule.
+
 ## CONTRIBUTION SYSTEM
 
 <div align="center">
