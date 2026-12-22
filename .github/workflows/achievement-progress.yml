@@ -2,9 +2,7 @@ name: Update achievement progress
 
 on:
   push:
-    paths:
-      - '.github/workflows/achievement-progress.yml'
-      - '.github/scripts/generate_achievement_progress.py'
+    branches: [main]
   workflow_dispatch:
   schedule:
     - cron: "0 8 * * 1"
@@ -14,6 +12,7 @@ permissions:
 
 jobs:
   update:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout profile repository
