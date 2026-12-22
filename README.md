@@ -108,7 +108,7 @@ A few places where I keep my learning and practice:
 
 <div align="center">
 
-[![GitHub Profile Trophies](https://github-profile-trophy.vercel.app/?username=sajad-ghadimi15&theme=darkhub&no-frame=true&no-bg=true&column=4&margin-w=12)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Profile Trophies](https://gitshine.com/trophy?username=sajad-ghadimi15&theme=radical&no-frame=true&no-bg=true&column=4&margin-w=12)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
